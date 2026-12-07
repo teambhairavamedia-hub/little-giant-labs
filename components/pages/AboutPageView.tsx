@@ -18,17 +18,17 @@ import { getLocalizedPath } from "@/lib/i18n/config";
 
 const stageIcons = [SparkIcon, ChartIcon, LayersIcon];
 
-/* Illustrations beside the English "Our story" paragraphs, in order: the idea, bridging the gap, the foundation, the
-   founders as mentors, their experience, the combined disciplines, the belief statement (announced) and the ecosystem */
-const storyIcons = ["idea", "bridge", "foundation", "mentor", "experience", "puzzle", "announce", "ecosystem"].map(
+/* Illustrations beside the English "Our story" paragraphs, in order: the idea, the foundation, the founders as
+   mentors, their experience, the combined disciplines and who the studio works with today */
+const storyIcons = ["idea", "foundation", "mentor", "experience", "puzzle", "ecosystem"].map(
   (name) => `/media/about/${name}.png`,
 );
 /* Paragraph indexes (after the opening line), in the order the timeline shows them: the founding statement ("That
-   thought sparked the creation of Little Giant Labs…") comes after the founders paragraph; it and the belief
-   statement ("Our belief is simple: …") are highlighted */
-const storyFoundationIndex = 2;
-const storyQuoteIndex = 6;
-const storyTimelineOrder = [0, 1, 3, storyFoundationIndex, 4, 5, storyQuoteIndex, 7];
+   thought sparked the creation of Little Giant Labs…") comes after the founders paragraph and is highlighted. The
+   belief statement is shown in the Purpose section, so the story no longer repeats it (no quote-styled paragraph). */
+const storyFoundationIndex = 1;
+const storyQuoteIndex = -1;
+const storyTimelineOrder = [0, 2, storyFoundationIndex, 3, 4, 5];
 
 const easeOut = [0.22, 1, 0.36, 1] as const;
 

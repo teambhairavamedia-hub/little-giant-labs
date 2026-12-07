@@ -19,7 +19,8 @@ function findService(slug: string) {
   const item = getDictionary("en").servicesPage.items[index];
   // First paragraph of the service description, cut at a word near 155 characters for search results
   const first = item.intro.split("\n\n")[0];
-  const description = first.length > 158 ? `${first.slice(0, 155).replace(/\s+\S*$/, "")}…` : first;
+  const description =
+    item.seoDescription ?? (first.length > 158 ? `${first.slice(0, 155).replace(/\s+\S*$/, "")}…` : first);
   return { index, item, description };
 }
 
@@ -27,8 +28,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const service = findService(slug);
   if (!service) return {};
-  // "Services in Pune" adds the words people search for; the layout template appends "| Little Giant Labs"
-  const title = `${service.item.label} Services in Pune`;
+  // Per-service SEO title (layout template appends "| Little Giant Labs"); technology-product intentionally omits "in Pune"
+  const title = service.item.seoTitle ?? (slug === "technology-product" ? `${service.item.label} Services` : `${service.item.label} Services in Pune`);
   return {
     title,
     description: service.description,
@@ -43,6 +44,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   if (!service) notFound();
   // The service and where it sits on the site, as structured data for search engines
   const url = `${siteConfig.url}/services/${slug}`;
+  const areaServed =
+    slug === "technology-product"
+      ? { "@type": "Country", name: "India" }
+      : [
+          { "@type": "City", name: "Pune" },
+          { "@type": "Country", name: "India" },
+        ];
   const structuredData = [
     {
       "@context": "https://schema.org",
@@ -51,7 +59,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       serviceType: service.item.label,
       description: service.description,
       url,
-      areaServed: "IN",
+      areaServed,
       provider: { "@type": "ProfessionalService", "@id": `${siteConfig.url}/#organization`, name: siteConfig.name, url: siteConfig.url },
     },
     {

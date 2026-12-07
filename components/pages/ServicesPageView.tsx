@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { ServiceGrid } from "@/components/services/ServiceGrid";
+import { ServiceFeaturedWork } from "@/components/services/ServiceFeaturedWork";
 import { Section } from "@/components/ui/Section";
 import { Card } from "@/components/ui/Card";
 import { accentTitle } from "@/components/ui/accentTitle";
@@ -90,12 +91,15 @@ export function ServicesPageView() {
         <ServicePillarSection key={servicePillars[index].slug} index={index} />
       ))}
 
+      {/* ── Featured flagship work (IDFC FIRST Bank & Quberx) ── */}
+      <ServiceFeaturedWork background={page.items.length % 2 === 0 ? "var(--lgl-section)" : "var(--lgl-bg)"} />
+
       {/* ── Capabilities overview (moved from the About page) ── */}
       <Section
         id="capabilities"
         theme="light"
         className="scroll-mt-28 py-12 md:py-18"
-        style={{ background: page.items.length % 2 === 0 ? "var(--lgl-section)" : "var(--lgl-bg)" }}
+        style={{ background: page.items.length % 2 === 0 ? "var(--lgl-bg)" : "var(--lgl-section)" }}
       >
         <Container>
           <div className="max-w-3xl">

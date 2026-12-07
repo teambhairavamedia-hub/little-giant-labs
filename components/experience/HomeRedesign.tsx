@@ -20,11 +20,11 @@ import {
   ShieldIcon,
   SparkIcon,
   TargetIcon,
-  TrendIcon,
 } from "@/components/ui/Icons";
 import { headingText, stripStop } from "@/components/ui/accentTitle";
 import { useI18n } from "@/lib/i18n/context";
 import { getLocalizedPath } from "@/lib/i18n/config";
+import { getDictionary } from "@/lib/i18n/dictionaries";
 import { servicePillars } from "@/lib/service-pillars";
 
 const whyIcons = [TargetIcon, LayersIcon, CompassIcon, ChartIcon];
@@ -269,7 +269,13 @@ export function HomeRedesign() {
                 <em>{headingText(workDict.titleEmphasis)}</em>
               </h2>
             </div>
-            <p>{workDict.subheading}</p>
+            {/* Credit instead of "how we…": LGL's role in these Bhairava Media projects is unconfirmed (see /work) */}
+            <p>
+              {workDict.attribution ?? getDictionary("en").home.work.attribution}{" "}
+              <a href="https://www.bhairavamedia.in/work" target="_blank" rel="noreferrer" className="text-[var(--lgl-gold)] underline underline-offset-4">
+                {dict.workPage.sourceLink} ↗
+              </a>
+            </p>
           </div>
           <WorkCarousel>
             {projects.map((project, index) => (
@@ -302,17 +308,7 @@ export function HomeRedesign() {
                     </strong>
                     {project.challenge}
                   </p>
-                  <div className="work-outcome">
-                    <strong>
-                      <TrendIcon size={13} />
-                      {workDict.outcomeLabel}
-                    </strong>
-                    <ul>
-                      {project.outcome.map((result) => (
-                        <li key={result}>{result}</li>
-                      ))}
-                    </ul>
-                  </div>
+                  {/* Outcome figures (views, cost savings) are unverified and not LGL's to claim, so they are not shown */}
                 </div>
               </article>
             ))}

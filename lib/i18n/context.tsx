@@ -4,7 +4,6 @@ import {
   createContext,
   useContext,
   useEffect,
-  useState,
   useCallback,
   type ReactNode,
 } from "react";
@@ -37,17 +36,15 @@ export function I18nProvider({
   const router = useRouter();
 
   // Determine current locale from pathname or fallback to initialLocale/default
-  const currentLocale = getLocaleFromPathname(pathname) || initialLocale || defaultLocale;
-  const [locale, setLocaleState] = useState<Locale>(currentLocale);
+  // Derived from the pathname on every render, so it never needs syncing through state in an effect
+  const locale: Locale = getLocaleFromPathname(pathname) || initialLocale || defaultLocale;
 
-  // Sync state and document lang whenever pathname changes
+  // Sync document lang whenever the locale changes
   useEffect(() => {
-    const detected = getLocaleFromPathname(pathname);
-    setLocaleState(detected);
     if (typeof document !== "undefined") {
-      document.documentElement.lang = detected;
+      document.documentElement.lang = locale;
     }
-  }, [pathname]);
+  }, [locale]);
 
   const switchLocale = useCallback(
     (targetLocale: Locale) => {
@@ -59,7 +56,6 @@ export function I18nProvider({
         document.documentElement.lang = targetLocale;
       }
 
-      setLocaleState(targetLocale);
       const targetPath = getLocalizedPath(pathname, targetLocale);
       router.push(targetPath);
     },

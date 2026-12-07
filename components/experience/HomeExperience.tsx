@@ -9,6 +9,9 @@ export function HomeExperience() {
   const [showIntro, setShowIntro] = useState(false);
 
   useEffect(() => {
+    // The intro flag lives in browser storage, which the server cannot read; checking it after mount keeps the
+    // server and first client render identical (no hydration mismatch), so this one state update is intended.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (!hasIntroPlayed()) setShowIntro(true);
   }, []);
 

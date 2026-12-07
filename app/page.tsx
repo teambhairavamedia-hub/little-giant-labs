@@ -6,10 +6,10 @@ import { jsonLdScript, organizationJsonLd, socialMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
 // What a shared link to the homepage shows
-const shareTitle = "Little Giant Labs — a strategic brand, creative, and digital growth studio";
+const shareTitle = "Little Giant Labs — Brand Strategy, Digital Marketing, Growth & Ad Production";
 const shareDescription =
   // Kept near 150 characters so link previews and search engines show it in full
-  "Little Giant Labs is a strategic brand, creative and digital growth studio in Pune, helping businesses show what they offer and why it matters.";
+  "Pune-based brand strategy, digital marketing, digital growth and ad production studio helping businesses grow in Pune and across India.";
 
 export async function generateMetadata(): Promise<Metadata> {
   const dict = getDictionary("en");

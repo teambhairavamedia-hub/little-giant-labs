@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { ServicePillarSection } from "@/components/pages/ServicesPageView";
+import { ServiceFeaturedWork } from "@/components/services/ServiceFeaturedWork";
 import { useI18n } from "@/lib/i18n/context";
 import { getLocalizedPath } from "@/lib/i18n/config";
 import { servicePillars } from "@/lib/service-pillars";
@@ -27,6 +28,11 @@ export function ServiceDetailView({ index }: { index: number }) {
       </Container>
 
       <ServicePillarSection index={index} headingLevel="h1" />
+
+      <ServiceFeaturedWork
+        slug={servicePillars[index].slug}
+        background={index % 2 === 0 ? "var(--lgl-bg)" : "var(--lgl-section)"}
+      />
 
       <section className="border-b border-lgl-fg/10 py-12 md:py-18" style={{ background: "var(--lgl-bg)" }}>
         <Container>

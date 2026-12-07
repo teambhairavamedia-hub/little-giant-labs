@@ -14,7 +14,6 @@ export async function generateMetadata(): Promise<Metadata> {
       canonical: "/about",
       languages: {
         en: "/about",
-        hi: "/hi/about",
         mr: "/mr/about",
         es: "/es/about",
         de: "/de/about",
