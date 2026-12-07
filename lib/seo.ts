@@ -39,7 +39,22 @@ export function organizationJsonLd() {
     image: `${siteConfig.url}/opengraph-image`,
     description: siteConfig.description,
     founder: siteConfig.founders.map((name) => ({ "@type": "Person", name })),
-    knowsAbout: ["Brand strategy", "Brand positioning", "Creative content", "Digital marketing", "Employer branding", "Product marketing"],
+    knowsAbout: [
+      "Brand strategy",
+      "Brand positioning",
+      "Digital marketing",
+      "Digital growth",
+      "Ad production",
+      "Brand films",
+      "Creative content",
+      "Employer branding",
+      "B2B marketing",
+      "Product marketing",
+    ],
+    parentOrganization: {
+      "@type": "Organization",
+      name: "Bhairava Media House LLP",
+    },
     email: siteConfig.email,
     telephone: `+${siteConfig.whatsapp.number}`,
     address: {
@@ -50,7 +65,11 @@ export function organizationJsonLd() {
       postalCode: "412115",
       addressCountry: "IN",
     },
-    areaServed: "IN",
+    areaServed: [
+      { "@type": "City", name: "Pune" },
+      { "@type": "AdministrativeArea", name: "Maharashtra" },
+      { "@type": "Country", name: "India" },
+    ],
     // Official profiles: lets Google link them to this business (and show them for brand searches)
     sameAs: Object.values(siteConfig.social),
   };
@@ -109,18 +128,18 @@ export function webPageJsonLd(
    "Last updated" line. Update a page's date when its visible content changes, not on every deploy, so search engines
    can trust it. Service detail pages share the "/services/*" date. */
 export const pageLastModified = {
-  "/": "2026-11-12",
-  "/services": "2026-11-04",
-  "/services/*": "2026-11-04",
-  "/about": "2026-11-12",
-  "/contact": "2026-11-12",
-  "/work": "2026-11-04",
+  "/": "2026-12-07",
+  "/services": "2026-12-07",
+  "/services/*": "2026-12-07",
+  "/about": "2026-12-07",
+  "/contact": "2026-12-07",
+  "/work": "2026-12-07",
   "/privacy": "2026-11-10",
 } as const;
 
 /** One line telling search engines and AI assistants which "Little Giant Labs" this is */
 export const DISAMBIGUATION =
-  "Little Giant Labs is a brand strategy, creative and digital growth studio in Pune, India (littlegiantlabs.in). It is not Giant Labs, Inc. (the children's app developer) or Little Giant Ladder Systems.";
+  "Little Giant Labs is a brand strategy, digital marketing, digital growth and ad production studio in Pune, India (littlegiantlabs.in), serving businesses in Pune and across India. It is a brand studio by Bhairava Media House LLP, and is not Giant Labs, Inc. (the children's app developer) or Little Giant Ladder Systems.";
 
 /** Serialises JSON-LD for a <script> tag, escaping "<" so the content can't close the tag early. */
 export function jsonLdScript(data: object): string {

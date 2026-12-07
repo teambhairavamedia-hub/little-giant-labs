@@ -787,6 +787,8 @@ html[data-consent="chosen"] .cookie-consent[data-prerendered] { display:none; }
 .work-copy h3::after { content:""; position:absolute; left:0; right:0; bottom:0; width:2.5rem; height:1px; margin-inline:auto; background:var(--home-gold); transform-origin:center; transition:transform .55s cubic-bezier(.2,.7,.2,1); }
 .work-copy .work-challenge,.work-copy .work-outcome { color:var(--lgl-muted); font-size:1rem; line-height:1.6; }
 .work-copy .work-challenge { padding-bottom:1.1rem; }
+/* The challenge is the card's last block now that outcome figures are not shown */
+.work-copy .work-challenge:last-child { padding-bottom:var(--work-pad); }
 .work-copy .work-outcome { padding-bottom:var(--work-pad); }
 .work-outcome ul { display:grid; gap:.45rem; margin:0; padding:0; list-style:none; }
 .work-outcome li { position:relative; padding-left:1rem; color:var(--lgl-soft); }

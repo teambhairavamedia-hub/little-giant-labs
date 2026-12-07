@@ -6,7 +6,7 @@ export const en: TranslationDictionary = {
   nav: {
     home: "Home",
     services: "Services",
-    ourWork: "Our Work",
+    ourWork: "Selected Work",
     aboutUs: "About Us",
     contact: "Contact",
     cta: "Discuss Your Business Challenge",
@@ -18,15 +18,15 @@ export const en: TranslationDictionary = {
   },
   home: {
     hero: {
-      eyebrow: "Brand Strategy · Creative · Digital Growth",
+      eyebrow: "B2B & Technology Brand Strategy · Creative · Digital Growth",
       titlePart1: "Make your brand ",
       titleEmphasis: "matter",
       titlePart2: "",
       tagline: "Strategy that shapes it. Creativity that brings it to life. Digital that moves it forward.",
       intro:
-        "We help businesses figure out what makes them special, show the world why it matters, and give people a reason to choose them.",
+        "We help B2B and technology businesses figure out what makes them special, show the world why it matters, and give people a reason to choose them.",
       discussProject: "Discuss Your Business Challenge",
-      exploreWork: "Explore Our Work",
+      exploreWork: "Explore Selected Work",
       growthSystem: "The growth system",
     },
     services: {
@@ -195,6 +195,9 @@ export const en: TranslationDictionary = {
       titlePart1: "Ideas are only the beginning. ",
       titleEmphasis: "Impact is the point.",
       subheading: "Explore how we bring business challenges, strategic thinking and creative execution together to create work that connects with people.",
+      // Same position as the /work page (workPage.attribution): these projects come from Bhairava Media's public
+      // portfolio and LGL's role is unconfirmed, so the homepage credits them and shows no performance figures
+      attribution: "These projects are attributed to Bhairava Media’s public portfolio. Little Giant Labs’ role in them has not been confirmed, and performance figures are not shown.",
       challengeLabel: "Challenge",
       outcomeLabel: "Outcome",
       ariaRegion: "Selected work projects",
@@ -264,7 +267,7 @@ export const en: TranslationDictionary = {
   about: {
     header: {
       eyebrow: "About Little Giant Labs",
-      title: "We build digital movements",
+      title: "We make great businesses easier to understand and choose",
       description: "We turn business value into brands people understand, remember and choose.",
       secondaryCta: "Explore our services",
     },
@@ -273,13 +276,11 @@ export const en: TranslationDictionary = {
       paragraphs: [
         "Great products deserve great stories. Great stories deserve to be heard.",
         "Little Giant Labs was born from a simple yet powerful realisation shared by its founders, Samir and Rajesh: there are countless great products and services out there that have the potential to make a real difference, yet many struggle to reach the people who need them. Often, the challenge isn't the quality of the offering, but how it is branded, positioned, communicated, and brought to the right audience.",
-        "We saw an opportunity to bridge this gap. What if we could help great ideas, products, and services find their voice, tell their stories better, and connect with the right people? And what if we could make this journey simpler, more systematic, and mutually rewarding for both producers and consumers?",
-        "That thought sparked the creation of Little Giant Labs — a strategic brand, creative, and digital growth studio that helps businesses bring clarity to what they offer, communicate why it matters, and connect meaningfully with the people who value it.",
+        "That realisation sparked the creation of Little Giant Labs — a strategic brand, creative, and digital growth studio that helps businesses bring clarity to what they offer, communicate why it matters, and connect meaningfully with the people who value it.",
         "Samir and Rajesh, the founders and guiding force behind Little Giant Labs, bring over 50 years of combined corporate experience across startups and multinational corporations. Having evolved from hands-on engineering roles to leadership positions, they bring together a distinctive blend of technology expertise, business acumen, creative thinking, and strategic vision.",
         "Samir and Rajesh's experience spans software engineering, enterprise product development and delivery, sales, presales, business development, branding, and marketing. They have worked across diverse industries, technologies, and business environments, delivering large-scale enterprise solutions while understanding what it takes to build, position, and grow successful businesses.",
         "This combination of technology, creativity, and business strategy shapes the way Little Giant Labs works. We look beyond just creating brands or delivering marketing collateral. We focus on understanding the business, discovering what makes an offering valuable, crafting its story, and building meaningful connections with the audiences that matter.",
-        "Our belief is simple: Great products deserve great stories, and great stories deserve to reach the right people.",
-        "At Little Giant Labs, we aspire to create a collaborative ecosystem where businesses, creators, producers, and consumers can discover value, build meaningful relationships, and grow together.",
+        "Today, Little Giant Labs works with B2B and technology businesses, from startups to established enterprises, to clarify what they offer, position it for the people who make buying decisions and communicate it with confidence.",
       ],
     },
     purpose: {
@@ -347,7 +348,7 @@ export const en: TranslationDictionary = {
   servicesPage: {
     heading: "Good marketing starts with a *clear business strategy.*",
     quote: "“We don't start by selling a list of services. We start by understanding the outcome you need, then bring together the right mix of strategy, creative and execution to get there.”",
-    approach: "We start by understanding the business challenge and the outcome you want to achieve. Then we bring together the right mix of strategy, creativity and digital execution to build a solution tailored to your needs—with success measured by the impact it creates, not just the deliverables we produce.",
+    approach: "Each solution is tailored to your needs, with success measured by the impact it creates, not just the deliverables we produce.",
     intro: "Whether you need to clarify your positioning, build a distinctive brand, create compelling content or activate a digital growth programme, the work is shaped around your business objectives.",
     jumpLabel: "Jump to a service",
     helpLabel: "What we can help with",
@@ -429,6 +430,9 @@ export const en: TranslationDictionary = {
       {
         label: "Brand Strategy",
         title: "Know what makes you different *and make it matter.*",
+        seoTitle: "Brand Strategy & Positioning Services in Pune & India",
+        seoDescription:
+          "Brand strategy and positioning services in Pune and across India: brand discovery, competitor positioning, messaging and brand architecture by Little Giant Labs.",
         intro: "When a business cannot clearly articulate its value, even great products and services can struggle to stand out. We help you define your positioning, sharpen your story and create a foundation for consistent brand communication.",
         help: [
           "Brand discovery and strategic assessment",
@@ -445,10 +449,14 @@ export const en: TranslationDictionary = {
       {
         label: "Creative & Content",
         title: "Make your brand recognisable, *relevant and memorable.*",
-        intro: "A strong strategy needs an equally strong expression. We turn brand direction into creative ideas, content and communication that help your business show up consistently across the places your audience encounters it.",
+        seoTitle: "Ad Production, Brand Films & Creative Studio in Pune & India",
+        seoDescription:
+          "Creative studio and ad production services in Pune and across India: brand identity, commercial ad films, corporate video and campaign creative.",
+        intro: "A strong strategy needs an equally strong expression. We turn brand direction into creative ideas, ad production, films and content that help your business show up consistently across the places your audience encounters it.",
         help: [
           "Creative concept development and art direction",
           "Brand identity and visual communication",
+          "Commercial ad production, brand films and corporate video",
           "Campaign concepts and creative assets",
           "Website and marketing copy",
           "Content planning and brand storytelling",
@@ -461,11 +469,14 @@ export const en: TranslationDictionary = {
       {
         label: "Digital Growth",
         title: "Turn your strategy into *meaningful audience engagement.*",
+        seoTitle: "Digital Marketing & Digital Growth Services in Pune & India",
+        seoDescription:
+          "Digital marketing and digital growth services in Pune and across India: campaign strategy, paid media management, social activation and conversion optimisation.",
         intro: "Digital marketing works best when the audience, message, channel and business objective are aligned. We help translate your strategy into focused digital activity and use relevant performance signals to inform what happens next.",
         help: [
           "Digital campaign strategy and planning",
           "Social media and content activation",
-          "Paid media planning and campaign management, where offered",
+          "Paid media planning and campaign management",
           "Website and landing-page messaging optimisation",
           "Audience engagement and content distribution",
           "Campaign reporting and performance review",
@@ -477,6 +488,9 @@ export const en: TranslationDictionary = {
       {
         label: "Employer Brand",
         title: "Help the right people see *why they should work with you.*",
+        seoTitle: "Employer Brand & Recruitment Marketing Services in Pune & India",
+        seoDescription:
+          "Employer branding and recruitment marketing in Pune and across India: EVP messaging, corporate recruitment films and talent campaigns.",
         intro: "The way an organisation communicates its culture and opportunities influences how prospective employees perceive it. We help businesses articulate their employer story and translate it into recruitment and talent communication.",
         help: [
           "Employer brand positioning and messaging",
@@ -484,7 +498,7 @@ export const en: TranslationDictionary = {
           "Recruitment campaign concepts and creative",
           "Talent-focused digital content",
           "Careers-page and recruitment communication content",
-          "Campaign reporting, where measurement is included",
+          "Campaign reporting",
         ],
         outcome: "A clearer employer narrative and more consistent communication with the people your organisation wants to attract.",
         fit: "You are scaling your team, launching a recruitment campaign or need to communicate your culture and employee proposition more effectively.",
@@ -493,6 +507,9 @@ export const en: TranslationDictionary = {
       {
         label: "Technology & Product Marketing",
         title: "Great technology doesn't automatically translate into *clear market value.*",
+        seoTitle: "Technology & Product Marketing Services",
+        seoDescription:
+          "Technology and product marketing for SaaS, AI and cybersecurity businesses across India: positioning, messaging and launch communication that makes complex products clear.",
         intro: "Buyers need to understand the problem a product solves, why its approach matters and why they should trust it.\n\nWe help technology businesses connect product capabilities with customer needs through positioning, messaging, launch communication and digital experiences designed for the audiences that influence buying decisions.",
         help: [
           "SaaS and AI product positioning and messaging",
@@ -610,54 +627,83 @@ export const en: TranslationDictionary = {
     returnHome: "Return to the main website ↗",
   },
   workPage: {
-    eyebrow: "Selected projects",
-    title: "Featured by Bhairava Media.",
-    attribution: "These six projects and summaries are attributed to Bhairava Media’s public portfolio. Little Giant Labs’ role in these projects and authorization to present them as LGL work have not been confirmed. Images, video, and unverified performance claims are omitted.",
+    eyebrow: "Selected Work",
+    title: "Work organised by *who we build for.*",
+    attribution: "Explore brand strategy, employer branding, ad production and digital growth projects structured by buyer type — from enterprise institutions and technology innovators to consumer brands and entertainment.",
     sourceLink: "View Bhairava Media’s source portfolio",
-    filterLabel: "Filter projects by category",
+    featuredEyebrow: "Featured Work",
+    featuredTitle: "Enterprise & technology *flagship engagements.*",
+    browseEyebrow: "Browse by buyer type",
+    browseTitle: "Explore our portfolio *by sector.*",
+    buyerTypes: {
+      "enterprise-bfsi": "Enterprise & BFSI",
+      "b2b-technology": "B2B & Technology",
+      "consumer-growth": "Consumer & Growth Brands",
+      "consumer-entertainment": "Consumer & Entertainment",
+    },
+    approachLabel: "Approach",
+    relevantServicesLabel: "Relevant services",
+    discussSimilar: "Discuss a similar project",
+    clientRosterLabel: "Selected client engagement",
+    detailsOnRequest: "Project portfolio available on request",
+    filterLabel: "Filter projects by buyer type",
     allCategories: "All",
     searchLabel: "Search projects",
     searchPlaceholder: "Search projects",
     viewLabel: "Project view",
     grid: "Grid",
     list: "List",
-    previewLabel: "Project preview",
-    mediaPending: "Media pending authorization",
-    exploreProject: "Explore project",
+    previewLabel: "Client engagement",
+    mediaPending: "Portfolio details available on request",
+    exploreProject: "View project",
     readDetails: "Read project details",
     noResults: "No projects found",
     clearFilters: "Clear filters",
     closeDetails: "Close project details",
-    sourceDetails: "View details on Bhairava Media",
+    sourceDetails: "Discuss a similar project",
     projects: {
       "idfc-first-bank": {
-        category: "Brand Launch",
-        displayTag: "Emerging Banker",
+        category: "Enterprise & BFSI",
+        displayTag: "Emerging Banker Program",
         description: "IDFC FIRST Bank needed a high-impact recruitment and branding showcase for its Emerging Banker Program to attract top financial talent from across India.",
+        approach: "Cinematic storytelling around career acceleration, employee culture, and financial leadership, supported by multi-channel video assets and landing-page media.",
       },
       "quberx-brand-identity": {
-        category: "Creative Direction",
+        category: "B2B & Technology",
         displayTag: "Brand Identity",
         description: "Quberx needed a modern, minimalist brand system and asset library to position itself as a forward-thinking technology innovator.",
+        approach: "Custom visual identity guidelines, digital interface concepts, and marketing creative.",
+      },
+      "freshoo": {
+        category: "Consumer & Growth Brands",
+        displayTag: "Brand & Growth",
+        description: "Selected consumer brand engagement from our client roster. Scope and creative work are available to review during a discovery call.",
+      },
+      "lsf": {
+        category: "Consumer & Growth Brands",
+        displayTag: "Brand & Creative",
+        description: "Selected brand collaboration from our client roster. Scope and creative work are available to review during a discovery call.",
       },
       "adhyaksh-film-shoot": {
-        category: "Brand Launch",
-        displayTag: "",
+        category: "Consumer & Entertainment",
+        displayTag: "Film Campaign",
         description: "Bhairava Films’ official announcement shoot for ‘Adhyaksh’ called for dynamic promotional posters and high-energy social creative.",
+        approach: "Creative direction, set design, portrait photography, promotional assets, and digital rollout.",
       },
       "danny-pandit-brahmaa": {
-        category: "Social Content",
-        displayTag: "",
+        category: "Consumer & Entertainment",
+        displayTag: "Music & Viral Campaign",
         description: "The project aimed to build momentum and explosive viral traction for the official anthem launch featuring Danny Pandit and Brahmaa.",
+        approach: "Social hooks, creative teasers, and multi-format promotional campaigns across Instagram and YouTube.",
       },
       "erik-vinmayi-96": {
-        category: "Cinematic Film",
-        displayTag: "",
+        category: "Consumer & Entertainment",
+        displayTag: "Music Visual Campaign",
         description: "A nostalgic, emotional visual campaign for the release of the ‘96’ music track.",
       },
       "commercial-adshoot-series": {
-        category: "Performance Ads",
-        displayTag: "",
+        category: "Consumer & Entertainment",
+        displayTag: "Viral Commercial Series",
         description: "A humorous, relatable commercial series designed to capture Gen-Z and millennial attention across social feeds.",
       },
     },
@@ -677,30 +723,31 @@ export const en: TranslationDictionary = {
   },
   seo: {
     services: {
-      title: "Branding & Digital Marketing Services | Little Giant Labs",
+      title: "Digital Marketing, Brand Strategy & Ad Production | Little Giant Labs",
       description:
-        "Brand strategy, creative content, digital marketing, employer branding and technology services from Little Giant Labs, a marketing agency in Pune, India.",
+        "Brand strategy, digital marketing, digital growth, ad production, employer branding and product marketing services in Pune and across India.",
     },
     home: {
-      title: "Little Giant Labs | Brand Strategy, Creative Growth Studio",
+      title: "Little Giant Labs | Brand Strategy, Digital Marketing & Ad Production",
       description:
         // Kept within 150–160 characters so search engines show it in full
-        "Little Giant Labs is a Pune-based brand strategy, creative growth studio. We help businesses show what makes them special and why people should choose them.",
+        "Pune-based brand strategy, digital marketing, digital growth and ad production studio helping B2B and consumer brands grow in Pune and across India.",
     },
     about: {
       // Already contains the brand, so app/about/page.tsx uses it as an absolute title
       title: "About - Little Giant Labs",
       description:
-        "Learn how Little Giant Labs connects business thinking, brand strategy, creative storytelling and digital execution to help businesses communicate their value.",
+        "Learn how Little Giant Labs in Pune connects brand strategy, digital marketing, digital growth and ad production for businesses across India.",
     },
     contact: {
       title: "Contact Us",
       description:
-        "Contact Little Giant Labs to discuss brand strategy, creative or digital marketing for your business. Send an enquiry, book a call or message us on WhatsApp.",
+        "Contact Little Giant Labs in Pune to discuss brand strategy, digital marketing, digital growth or ad production for your business across India.",
     },
     work: {
-      title: "Our Work: Brand & Creative Projects",
-      description: "Explore selected brand, creative and digital work by Little Giant Labs, shaped around clear business challenges and outcomes.",
+      title: "Selected Work — Brand Strategy, Digital Growth & Ad Production",
+      description:
+        "Selected brand strategy, employer branding, ad production and digital growth work by Little Giant Labs for enterprise, technology and consumer brands across India.",
     },
     applicationReceived: {
       title: "Application Received",

@@ -214,20 +214,28 @@ export function Footer() {
         </div>
 
         {/* Bottom copyright & compliance */}
-        <div className="relative pt-8 border-t border-lgl-fg/5 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between z-10">
-          <p className="footer-legal">
-            © {new Date().getFullYear()} {dict.footer.copyright}
-            {/* English only for now */}
-            <span className="mx-2" aria-hidden="true">·</span>
-            <Link href="/privacy" className="underline-offset-4 hover:text-lgl-fg hover:underline">Privacy Policy</Link>
-            <span className="mx-2" aria-hidden="true">·</span>
-            <button type="button" onClick={openConsentSettings} className="cursor-pointer uppercase underline-offset-4 hover:text-lgl-fg hover:underline [letter-spacing:inherit]">
-              Cookie settings
-            </button>
+        <div className="relative pt-8 border-t border-lgl-fg/5 flex flex-col gap-4 z-10">
+          <p
+            className="text-center text-xs font-medium tracking-[0.04em] text-lgl-fg/80 lg:text-left"
+            style={{ fontFamily: "var(--font-dm-sans), sans-serif" }}
+          >
+            Little Giant Labs : A brand studio by Bhairava Media House LLP
           </p>
-          <p className="footer-legal">
-            {dict.footer.slogan}
-          </p>
+          <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+            <p className="footer-legal">
+              © {new Date().getFullYear()} {dict.footer.copyright}
+              {/* English only for now */}
+              <span className="mx-2" aria-hidden="true">·</span>
+              <Link href="/privacy" className="underline-offset-4 hover:text-lgl-fg hover:underline">Privacy Policy</Link>
+              <span className="mx-2" aria-hidden="true">·</span>
+              <button type="button" onClick={openConsentSettings} className="cursor-pointer uppercase underline-offset-4 hover:text-lgl-fg hover:underline [letter-spacing:inherit]">
+                Cookie settings
+              </button>
+            </p>
+            <p className="footer-legal">
+              {dict.footer.slogan}
+            </p>
+          </div>
         </div>
 
         {/* Giant Watermark Background Logo */}

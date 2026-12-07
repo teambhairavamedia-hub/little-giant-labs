@@ -111,6 +111,8 @@ export interface TranslationDictionary {
       titlePart1: string;
       titleEmphasis: string;
       subheading: string;
+      /** Credit shown instead of the subheading while LGL's role in these projects is unconfirmed; English fallback */
+      attribution?: string;
       challengeLabel: string;
       outcomeLabel: string;
       ariaRegion: string;
@@ -214,6 +216,10 @@ export interface TranslationDictionary {
       title: string;
       /* Paragraphs separated by a blank line */
       intro: string;
+      /* Custom page title (before "| Little Giant Labs") for the service's own page */
+      seoTitle?: string;
+      /* Search-result description for the service page when the intro's first paragraph is too short */
+      seoDescription?: string;
       help: string[];
       outcome?: string;
       fit?: string;
@@ -279,6 +285,16 @@ export interface TranslationDictionary {
     title: string;
     attribution: string;
     sourceLink: string;
+    featuredEyebrow?: string;
+    featuredTitle?: string;
+    browseEyebrow?: string;
+    browseTitle?: string;
+    buyerTypes?: Record<string, string>;
+    approachLabel?: string;
+    relevantServicesLabel?: string;
+    discussSimilar?: string;
+    clientRosterLabel?: string;
+    detailsOnRequest?: string;
     filterLabel: string;
     allCategories: string;
     searchLabel: string;
@@ -294,7 +310,7 @@ export interface TranslationDictionary {
     clearFilters: string;
     closeDetails: string;
     sourceDetails: string;
-    projects: Record<string, { category: string; displayTag: string; description: string }>;
+    projects: Record<string, { category: string; displayTag: string; description: string; approach?: string }>;
   };
   footer: {
     ctaEyebrow: string;

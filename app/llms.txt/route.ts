@@ -25,13 +25,14 @@ export function GET() {
 
 > ${clean(dict.seo.home.description)}
 
-${siteConfig.name} is a strategic brand, creative, and digital growth studio based in Pune, India. It works with businesses on brand strategy, creative and content, digital growth, employer branding, and technology and product marketing.
+${siteConfig.name} is a brand strategy, digital marketing, digital growth and ad production studio based in Pune, India, serving businesses in Pune and across India. It is a brand studio by Bhairava Media House LLP, working with businesses on brand strategy, creative content and ad production, digital marketing and growth, employer branding, and technology and product marketing.
 
 ## Key facts
 
 - Name: ${siteConfig.name} (also written LittleGiantLabs)
-- What it is: brand strategy, creative and digital growth studio
-- Location: Pune, Maharashtra, India
+- Studio lineage: Little Giant Labs : A brand studio by Bhairava Media House LLP
+- What it is: brand strategy, digital marketing, digital growth and ad production studio
+- Location: Pune, Maharashtra, India (serving Pune and across India)
 - Founders: ${siteConfig.founders.join(" and ")}, with over 50 years of combined corporate experience across startups and multinational companies
 - Website: ${siteConfig.url}
 - Who it works with: startups, growing businesses and established enterprises
@@ -47,7 +48,7 @@ ${services.join("\n")}
 ## Company
 
 - [About](${url("/about")}): ${clean(dict.seo.about.description)}
-- [Our work](${url("/work")}): ${clean(dict.seo.work.description)}
+- [Selected work](${url("/work")}): ${clean(dict.seo.work.description)}
 - [Contact](${url("/contact")}): ${clean(dict.seo.contact.description)}
 
 ## Contact details

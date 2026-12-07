@@ -46,12 +46,8 @@ export function CalendlyWidget() {
   // toggle, preserving the user's selected date, time, and booking progress.
   const url = buildCalendlyUrl();
 
-  // If window.Calendly is already on the page (e.g. client-side navigation), record script as loaded
-  useEffect(() => {
-    if (typeof window !== "undefined" && window.Calendly) {
-      setScriptLoaded(true);
-    }
-  }, []);
+  // If window.Calendly is already on the page (e.g. client-side navigation), the init effect below finds it
+  // directly through tryInit(), so no extra state update is needed here.
 
   // Listen to Calendly's postMessage events for dynamic height adjustments and
   // booking-progress tracking.

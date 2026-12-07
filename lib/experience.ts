@@ -1,5 +1,46 @@
 import { resolveRemoteMediaUrl } from "@/lib/media";
 import { mediaUrls } from "@/lib/media-paths";
+import type { servicePillars } from "@/lib/service-pillars";
+
+export type ServicePillarSlug = (typeof servicePillars)[number]["slug"];
+
+export type BuyerTypeKey =
+  | "enterprise-bfsi"
+  | "b2b-technology"
+  | "consumer-growth"
+  | "consumer-entertainment";
+
+export const buyerTypeOrder: readonly BuyerTypeKey[] = [
+  "enterprise-bfsi",
+  "b2b-technology",
+  "consumer-growth",
+  "consumer-entertainment",
+];
+
+export const buyerTypeLabels: Record<BuyerTypeKey, string> = {
+  "enterprise-bfsi": "Enterprise & BFSI",
+  "b2b-technology": "B2B & Technology",
+  "consumer-growth": "Consumer & Growth Brands",
+  "consumer-entertainment": "Consumer & Entertainment",
+};
+
+export interface WorkPortfolioItem {
+  slug: string;
+  client: string;
+  buyerType: BuyerTypeKey;
+  category: string;
+  displayTag: string;
+  challenge: string;
+  approach?: string;
+  image?: string;
+  detailImage?: string;
+  additionalImages?: string[];
+  video?: string;
+  mediaType: "video" | "image" | "brand";
+  aspectRatio: string;
+  featured: boolean;
+  serviceSlugs: readonly ServicePillarSlug[];
+}
 
 export const experienceConfig = {
   marquee: [
@@ -151,3 +192,143 @@ export const experienceConfig = {
     },
   ],
 };
+
+/* Portfolio organised by buyer type for /work and relevant service pages.
+   IDFC FIRST Bank and Quberx lead as flagship case studies; Freshoo and LSF are grouped under
+   Consumer & Growth Brands; film, music and viral projects live under Consumer & Entertainment. */
+export const workPortfolio: readonly WorkPortfolioItem[] = [
+  {
+    slug: "idfc-first-bank",
+    client: "IDFC FIRST Bank",
+    buyerType: "enterprise-bfsi",
+    category: buyerTypeLabels["enterprise-bfsi"],
+    displayTag: "Emerging Banker Program",
+    challenge:
+      "IDFC FIRST Bank needed a high-impact recruitment and branding showcase for its Emerging Banker Program to attract top financial talent from across India.",
+    approach:
+      "Cinematic storytelling around career acceleration, employee culture, and financial leadership, supported by multi-channel video assets and landing-page media.",
+    image: resolveRemoteMediaUrl(mediaUrls.idfcCover),
+    video: resolveRemoteMediaUrl(mediaUrls.idfcVideo),
+    mediaType: "video",
+    aspectRatio: "16/9",
+    featured: true,
+    serviceSlugs: ["employer-brand", "creative-content", "digital-growth"],
+  },
+  {
+    slug: "quberx-brand-identity",
+    client: "Quberx",
+    buyerType: "b2b-technology",
+    category: buyerTypeLabels["b2b-technology"],
+    displayTag: "Brand Identity",
+    challenge:
+      "Quberx needed a modern, minimalist brand system and asset library to position itself as a forward-thinking technology innovator.",
+    approach:
+      "Custom visual identity guidelines, digital interface concepts, and marketing creative.",
+    image: resolveRemoteMediaUrl(mediaUrls.quberxCover),
+    detailImage: resolveRemoteMediaUrl(mediaUrls.quberxDetail1),
+    additionalImages: [
+      resolveRemoteMediaUrl(mediaUrls.quberxDetail1),
+      resolveRemoteMediaUrl(mediaUrls.quberxDetail2),
+    ],
+    mediaType: "image",
+    aspectRatio: "1/1",
+    featured: true,
+    serviceSlugs: ["brand-strategy", "creative-content", "technology-product"],
+  },
+  {
+    slug: "freshoo",
+    client: "Freshoo",
+    buyerType: "consumer-growth",
+    category: buyerTypeLabels["consumer-growth"],
+    displayTag: "Brand & Growth",
+    challenge:
+      "Selected consumer brand engagement from our client roster. Scope and creative work are available to review during a discovery call.",
+    mediaType: "brand",
+    aspectRatio: "16/9",
+    featured: false,
+    serviceSlugs: ["brand-strategy", "digital-growth"],
+  },
+  {
+    slug: "lsf",
+    client: "LSF",
+    buyerType: "consumer-growth",
+    category: buyerTypeLabels["consumer-growth"],
+    displayTag: "Brand & Creative",
+    challenge:
+      "Selected brand collaboration from our client roster. Scope and creative work are available to review during a discovery call.",
+    mediaType: "brand",
+    aspectRatio: "16/9",
+    featured: false,
+    serviceSlugs: ["brand-strategy", "creative-content"],
+  },
+  {
+    slug: "adhyaksh-film-shoot",
+    client: "Adhyaksh (Bhairava Films)",
+    buyerType: "consumer-entertainment",
+    category: buyerTypeLabels["consumer-entertainment"],
+    displayTag: "Film Campaign",
+    challenge:
+      "Bhairava Films’ official announcement shoot for ‘Adhyaksh’ called for dynamic promotional posters and high-energy social creative.",
+    approach:
+      "Creative direction, set design, portrait photography, promotional assets, and digital rollout.",
+    image: resolveRemoteMediaUrl(mediaUrls.adhyakshCover),
+    detailImage: resolveRemoteMediaUrl(mediaUrls.adhyakshCover),
+    mediaType: "image",
+    aspectRatio: "3/4",
+    featured: false,
+    serviceSlugs: ["creative-content"],
+  },
+  {
+    slug: "danny-pandit-brahmaa",
+    client: "Zat Pat Pata Pat Anthem",
+    buyerType: "consumer-entertainment",
+    category: buyerTypeLabels["consumer-entertainment"],
+    displayTag: "Music & Viral Campaign",
+    challenge:
+      "The project aimed to build momentum and explosive viral traction for the official anthem launch featuring Danny Pandit and Brahmaa.",
+    approach:
+      "Social hooks, creative teasers, and multi-format promotional campaigns across Instagram and YouTube.",
+    image: resolveRemoteMediaUrl(mediaUrls.dannyPanditCover),
+    detailImage: resolveRemoteMediaUrl(mediaUrls.dannyPanditCover),
+    mediaType: "image",
+    aspectRatio: "3/4",
+    featured: false,
+    serviceSlugs: ["creative-content", "digital-growth"],
+  },
+  {
+    slug: "erik-vinmayi-96",
+    client: "Erik & Vinmayi Music - '96'",
+    buyerType: "consumer-entertainment",
+    category: buyerTypeLabels["consumer-entertainment"],
+    displayTag: "Music Visual Campaign",
+    challenge:
+      "A nostalgic, emotional visual campaign for the release of the ‘96’ music track.",
+    image: resolveRemoteMediaUrl(mediaUrls.erikVinmayiCover),
+    detailImage: resolveRemoteMediaUrl(mediaUrls.erikVinmayiCover),
+    mediaType: "image",
+    aspectRatio: "4/5",
+    featured: false,
+    serviceSlugs: ["creative-content"],
+  },
+  {
+    slug: "commercial-adshoot-series",
+    client: "Commercial Youth Series",
+    buyerType: "consumer-entertainment",
+    category: buyerTypeLabels["consumer-entertainment"],
+    displayTag: "Viral Commercial Series",
+    challenge:
+      "A humorous, relatable commercial series designed to capture Gen-Z and millennial attention across social feeds.",
+    image: resolveRemoteMediaUrl(mediaUrls.commercialSeriesCover),
+    detailImage: resolveRemoteMediaUrl(mediaUrls.commercialSeriesCover),
+    mediaType: "image",
+    aspectRatio: "4/5",
+    featured: false,
+    serviceSlugs: ["creative-content", "digital-growth"],
+  },
+];
+
+export const featuredWorkPortfolio = workPortfolio.filter((project) => project.featured);
+
+export function getFeaturedWorkForService(slug: ServicePillarSlug): WorkPortfolioItem[] {
+  return featuredWorkPortfolio.filter((project) => project.serviceSlugs.includes(slug));
+}

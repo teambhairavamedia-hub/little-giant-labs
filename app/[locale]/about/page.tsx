@@ -20,11 +20,12 @@ export async function generateMetadata({
   return {
     title: dict.seo.about.title,
     description: dict.seo.about.description,
+    // Keep /hi/about out of search indexes
+    ...(locale === "hi" ? { robots: { index: false, follow: true } } : {}),
     alternates: {
       canonical: locale === "en" ? "/about" : `/${locale}/about`,
       languages: {
         en: "/about",
-        hi: "/hi/about",
         mr: "/mr/about",
         es: "/es/about",
         de: "/de/about",
