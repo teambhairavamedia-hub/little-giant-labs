@@ -752,10 +752,12 @@ html[data-consent="chosen"] .cookie-consent[data-prerendered] { display:none; }
 /* Three centered carousel positions; each project moves through left, center,
    and right as the single active index changes. */
 .work-carousel { position:relative; padding-top:clamp(1.25rem,3vw,2.5rem); }
-.work-list { --work-pad:clamp(1.1rem,1.7vw,1.5rem); position:relative; width:135%; height:clamp(760px,59vw,840px); margin-left:-17.5%; overflow-x:clip; overflow-y:visible; touch-action:pan-y; }
+/* Card heights fit the longest case study (FAME 6.0's four-bullet outcome) without clipping; re-measure if the
+   case studies in home.work.projects get longer */
+.work-list { --work-pad:clamp(1.1rem,1.7vw,1.5rem); position:relative; width:135%; height:clamp(900px,73vw,1000px); margin-left:-17.5%; overflow-x:clip; overflow-y:visible; touch-action:pan-y; }
 .work-list:focus-visible { outline:1px solid var(--lgl-gold); outline-offset:-1px; }
 .work-list img { -webkit-user-drag:none; user-select:none; }
-.work-slide { position:absolute; top:50%; left:50%; width:min(48%,500px); height:clamp(660px,57vw,800px); filter:grayscale(1) brightness(.26); opacity:.9; transition:transform .56s cubic-bezier(.2,.7,.2,1),filter .48s cubic-bezier(.2,.7,.2,1),opacity .48s ease; cursor:pointer; }
+.work-slide { position:absolute; top:50%; left:50%; width:min(48%,500px); height:clamp(870px,71vw,970px); filter:grayscale(1) brightness(.26); opacity:.9; transition:transform .56s cubic-bezier(.2,.7,.2,1),filter .48s cubic-bezier(.2,.7,.2,1),opacity .48s ease; cursor:pointer; }
 .work-slide--left { z-index:1; transform:translate(calc(-50% - 43%),-50%) scale(.8); }
 .work-slide--center { z-index:2; transform:translate(-50%,-50%) scale(1.02); }
 .work-slide--right { z-index:1; transform:translate(calc(-50% + 43%),-50%) scale(.8); }
@@ -787,8 +789,6 @@ html[data-consent="chosen"] .cookie-consent[data-prerendered] { display:none; }
 .work-copy h3::after { content:""; position:absolute; left:0; right:0; bottom:0; width:2.5rem; height:1px; margin-inline:auto; background:var(--home-gold); transform-origin:center; transition:transform .55s cubic-bezier(.2,.7,.2,1); }
 .work-copy .work-challenge,.work-copy .work-outcome { color:var(--lgl-muted); font-size:1rem; line-height:1.6; }
 .work-copy .work-challenge { padding-bottom:1.1rem; }
-/* The challenge is the card's last block now that outcome figures are not shown */
-.work-copy .work-challenge:last-child { padding-bottom:var(--work-pad); }
 .work-copy .work-outcome { padding-bottom:var(--work-pad); }
 .work-outcome ul { display:grid; gap:.45rem; margin:0; padding:0; list-style:none; }
 .work-outcome li { position:relative; padding-left:1rem; color:var(--lgl-soft); }
@@ -858,8 +858,8 @@ html[data-consent="chosen"] .cookie-consent[data-prerendered] { display:none; }
  .service-video-copy>p:last-child { font-size:.88rem; }
  .service-video-controls { display:flex; align-items:center; justify-content:center; gap:1.25rem; margin-top:1.25rem; }
  .service-video-controls .work-arrow { width:40px; height:40px; }
- .work-list { width:calc(100% + 2rem); height:730px; margin-left:-1rem; }
- .work-slide { width:82%; height:700px; }
+ .work-list { width:calc(100% + 2rem); height:clamp(990px,calc(1370px - 64.3vw),1170px); margin-left:-1rem; }
+ .work-slide { width:82%; height:clamp(960px,calc(1340px - 64.3vw),1140px); }
  .work-slide--left { transform:translate(calc(-50% - 95%),-50%) scale(.82); }
  .work-slide--right { transform:translate(calc(-50% + 95%),-50%) scale(.82); }
  .work-list { --work-pad:1.2rem; }

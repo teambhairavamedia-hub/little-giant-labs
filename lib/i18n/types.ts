@@ -111,8 +111,6 @@ export interface TranslationDictionary {
       titlePart1: string;
       titleEmphasis: string;
       subheading: string;
-      /** Credit shown instead of the subheading while LGL's role in these projects is unconfirmed; English fallback */
-      attribution?: string;
       challengeLabel: string;
       outcomeLabel: string;
       ariaRegion: string;

@@ -3,23 +3,21 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, type CSSProperties } from "react";
-import { experienceConfig } from "@/lib/experience";
 import { WorkCarousel } from "@/components/experience/WorkCarousel";
 import {
   BuildingIcon,
   ChartIcon,
   ChipIcon,
-  ClapperIcon,
   CloudIcon,
   CompassIcon,
   FilmIcon,
   LayersIcon,
   LoopIcon,
-  MusicIcon,
   PenToolIcon,
   ShieldIcon,
   SparkIcon,
   TargetIcon,
+  TrendIcon,
 } from "@/components/ui/Icons";
 import { headingText, stripStop } from "@/components/ui/accentTitle";
 import { useI18n } from "@/lib/i18n/context";
@@ -31,28 +29,19 @@ const whyIcons = [TargetIcon, LayersIcon, CompassIcon, ChartIcon];
 const techIcons = [CloudIcon, ChipIcon, ShieldIcon, BuildingIcon];
 const closingIcons = [SparkIcon, LoopIcon, TargetIcon];
 
-const projectMeta = [
-  {
-    tone: "#9C1D28",
-    Icon: FilmIcon,
-    image: experienceConfig.portfolio[0].image,
-  },
-  {
-    tone: "#6F9AD1",
-    Icon: PenToolIcon,
-    image: experienceConfig.portfolio[1].image,
-  },
-  {
-    tone: "linear-gradient(90deg, #574622, #374F44)",
-    Icon: ClapperIcon,
-    image: experienceConfig.portfolio[2].image,
-  },
-  {
-    tone: "linear-gradient(90deg, #33262A, #422733)",
-    Icon: MusicIcon,
-    image: experienceConfig.portfolio[3].image,
-  },
-];
+/* Image, accent colour and icon for each "Selected work" case study, by slug (dict.home.work.projects). The images
+   are stored in the project (public/media/work), so they do not depend on external storage. */
+const projectMeta: Record<string, { image: string; tone: string; Icon: typeof FilmIcon }> = {
+  gripstone: { image: "/media/work/gripstone.jpg", tone: "#D6286A", Icon: BuildingIcon },
+  "fame-6": { image: "/media/work/fame-6.png", tone: "#9C1D28", Icon: SparkIcon },
+  "product-innovation-lab": { image: "/media/work/product-innovation-lab.png", tone: "#9C1D28", Icon: PenToolIcon },
+  leadiq: { image: "/media/work/leadiq.png", tone: "#9C1D28", Icon: ChipIcon },
+  freshoo: { image: "/media/work/freshoo.png", tone: "#2E7D32", Icon: PenToolIcon },
+  "happy-minds": { image: "/media/work/happy-minds.png", tone: "#B23A8E", Icon: LoopIcon },
+  "humans-the-great-dream": { image: "/media/work/humans-the-great-dream.png", tone: "#1E88E5", Icon: FilmIcon },
+  "ai-lab": { image: "/media/work/ai-lab.png", tone: "#9C1D28", Icon: ChipIcon },
+  "market-bytes": { image: "/media/work/market-bytes.png", tone: "#9C1D28", Icon: LayersIcon },
+};
 
 export function HomeRedesign() {
   const { dict, locale } = useI18n();
@@ -65,12 +54,10 @@ export function HomeRedesign() {
   // Each service has its own page in English; translated pages keep linking to the section on the Services page
   const serviceHref = (slug: string) => (locale === "en" ? `/services/${slug}` : `${servicesHref}#${slug}`);
 
-  const projects = workDict.projects.map((proj, idx) => ({
-    ...proj,
-    image: projectMeta[idx]?.image || experienceConfig.portfolio[idx]?.image,
-    tone: projectMeta[idx]?.tone || "#9C1D28",
-    Icon: projectMeta[idx]?.Icon || FilmIcon,
-  }));
+  // The case studies are written in English only, so every language shows the English list (labels stay translated)
+  const projects = getDictionary("en")
+    .home.work.projects.filter((proj) => projectMeta[proj.slug])
+    .map((proj) => ({ ...proj, ...projectMeta[proj.slug] }));
 
   // Draw the process line once the steps scroll into view (the class is added only after JS runs,
   // so without JS the steps simply show)
@@ -269,13 +256,7 @@ export function HomeRedesign() {
                 <em>{headingText(workDict.titleEmphasis)}</em>
               </h2>
             </div>
-            {/* Credit instead of "how we…": LGL's role in these Bhairava Media projects is unconfirmed (see /work) */}
-            <p>
-              {workDict.attribution ?? getDictionary("en").home.work.attribution}{" "}
-              <a href="https://www.bhairavamedia.in/work" target="_blank" rel="noreferrer" className="text-[var(--lgl-gold)] underline underline-offset-4">
-                {dict.workPage.sourceLink} ↗
-              </a>
-            </p>
+            <p>{workDict.subheading}</p>
           </div>
           <WorkCarousel>
             {projects.map((project, index) => (
@@ -308,7 +289,17 @@ export function HomeRedesign() {
                     </strong>
                     {project.challenge}
                   </p>
-                  {/* Outcome figures (views, cost savings) are unverified and not LGL's to claim, so they are not shown */}
+                  <div className="work-outcome">
+                    <strong>
+                      <TrendIcon size={13} />
+                      {workDict.outcomeLabel}
+                    </strong>
+                    <ul>
+                      {project.outcome.map((result) => (
+                        <li key={result}>{result}</li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
               </article>
             ))}

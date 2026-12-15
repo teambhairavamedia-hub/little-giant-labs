@@ -240,10 +240,14 @@ export const workPortfolio: readonly WorkPortfolioItem[] = [
     client: "Freshoo",
     buyerType: "consumer-growth",
     category: buyerTypeLabels["consumer-growth"],
-    displayTag: "Brand & Growth",
+    displayTag: "Brand Identity",
+    // From "Little Giant Labs: Selected Work"; images are self-hosted in public/media/work
     challenge:
-      "Selected consumer brand engagement from our client roster. Scope and creative work are available to review during a discovery call.",
-    mediaType: "brand",
+      "Give a new vegetable retailer an identity that stands out from day one, from the storefront to the packaging to social media.",
+    approach:
+      "One consistent identity across the store, bags, cups, containers and staff apron, with launch social creatives that tell the brand’s story: “One Month of Freshoo” and “From Scratch to Fresh”.",
+    image: "/media/work/freshoo.png",
+    mediaType: "image",
     aspectRatio: "16/9",
     featured: false,
     serviceSlugs: ["brand-strategy", "digital-growth"],
@@ -253,11 +257,15 @@ export const workPortfolio: readonly WorkPortfolioItem[] = [
     client: "LSF",
     buyerType: "consumer-growth",
     category: buyerTypeLabels["consumer-growth"],
-    displayTag: "Brand & Creative",
+    displayTag: "Gripstone: Product Branding",
+    // LSF (Laxmi Structures & Fixtures LLP) case study "Gripstone: From Patent to Presence"
     challenge:
-      "Selected brand collaboration from our client roster. Scope and creative work are available to review during a discovery call.",
-    mediaType: "brand",
-    aspectRatio: "16/9",
+      "Build a distinct digital identity for Gripstone and make its patented product proposition visible to the right construction and industry audience.",
+    approach:
+      "Built and launched Gripstone’s dedicated social media presence with a consistent product-focused content strategy, turning technical information into easy-to-understand content about product benefits, applications and use cases.",
+    image: "/media/work/gripstone.jpg",
+    mediaType: "image",
+    aspectRatio: "4/5",
     featured: false,
     serviceSlugs: ["brand-strategy", "creative-content"],
   },
