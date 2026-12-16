@@ -9,7 +9,7 @@ import { siteConfig } from "@/lib/site";
 const shareTitle = "Little Giant Labs — Brand Strategy, Digital Marketing, Growth & Ad Production";
 const shareDescription =
   // Kept near 150 characters so link previews and search engines show it in full
-  "Pune-based brand strategy, digital marketing, digital growth and ad production studio helping businesses grow in Pune and across India.";
+  "Pune-based brand strategy, digital marketing, digital growth and ad production studio helping businesses grow in India, the USA and beyond.";
 
 export async function generateMetadata(): Promise<Metadata> {
   const dict = getDictionary("en");
