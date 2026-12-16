@@ -4,7 +4,7 @@ export const siteConfig = {
   url: "https://www.littlegiantlabs.in",
   tagline: "Turn Attention Into Revenue.",
   description:
-    "Little Giant Labs is a Pune-based brand strategy, digital marketing, digital growth and ad production studio serving businesses in Pune and across India.",
+    "Little Giant Labs is a brand strategy, digital marketing, digital growth and ad production studio based in Pune, India, serving businesses in India, the USA and internationally.",
   // Founders as named on the About page; used in structured data and /llms.txt
   founders: ["Samir", "Rajesh"],
   email: "Hello@Littlegiantlabs.in",

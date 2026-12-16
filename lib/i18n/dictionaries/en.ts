@@ -503,7 +503,7 @@ export const en: TranslationDictionary = {
         title: "Know what makes you different *and make it matter.*",
         seoTitle: "Brand Strategy & Positioning Services in Pune & India",
         seoDescription:
-          "Brand strategy and positioning services in Pune and across India: brand discovery, competitor positioning, messaging and brand architecture by Little Giant Labs.",
+          "Brand strategy and positioning services for India, the USA and beyond: brand discovery, competitor positioning, messaging and brand architecture by Little Giant Labs.",
         intro: "When a business cannot clearly articulate its value, even great products and services can struggle to stand out. We help you define your positioning, sharpen your story and create a foundation for consistent brand communication.",
         help: [
           "Brand discovery and strategic assessment",
@@ -522,7 +522,7 @@ export const en: TranslationDictionary = {
         title: "Make your brand recognisable, *relevant and memorable.*",
         seoTitle: "Ad Production, Brand Films & Creative Studio in Pune & India",
         seoDescription:
-          "Creative studio and ad production services in Pune and across India: brand identity, commercial ad films, corporate video and campaign creative.",
+          "Creative studio and ad production services for India, the USA and beyond: brand identity, commercial ad films, corporate video and campaign creative.",
         intro: "A strong strategy needs an equally strong expression. We turn brand direction into creative ideas, ad production, films and content that help your business show up consistently across the places your audience encounters it.",
         help: [
           "Creative concept development and art direction",
@@ -542,7 +542,7 @@ export const en: TranslationDictionary = {
         title: "Turn your strategy into *meaningful audience engagement.*",
         seoTitle: "Digital Marketing & Digital Growth Services in Pune & India",
         seoDescription:
-          "Digital marketing and digital growth services in Pune and across India: campaign strategy, paid media management, social activation and conversion optimisation.",
+          "Digital marketing and digital growth services for India, the USA and beyond: campaign strategy, paid media management, social activation and conversion optimisation.",
         intro: "Digital marketing works best when the audience, message, channel and business objective are aligned. We help translate your strategy into focused digital activity and use relevant performance signals to inform what happens next.",
         help: [
           "Digital campaign strategy and planning",
@@ -561,7 +561,7 @@ export const en: TranslationDictionary = {
         title: "Help the right people see *why they should work with you.*",
         seoTitle: "Employer Brand & Recruitment Marketing Services in Pune & India",
         seoDescription:
-          "Employer branding and recruitment marketing in Pune and across India: EVP messaging, corporate recruitment films and talent campaigns.",
+          "Employer branding and recruitment marketing for India, the USA and beyond: EVP messaging, corporate recruitment films and talent campaigns.",
         intro: "The way an organisation communicates its culture and opportunities influences how prospective employees perceive it. We help businesses articulate their employer story and translate it into recruitment and talent communication.",
         help: [
           "Employer brand positioning and messaging",
@@ -580,7 +580,7 @@ export const en: TranslationDictionary = {
         title: "Great technology doesn't automatically translate into *clear market value.*",
         seoTitle: "Technology & Product Marketing Services",
         seoDescription:
-          "Technology and product marketing for SaaS, AI and cybersecurity businesses across India: positioning, messaging and launch communication that makes complex products clear.",
+          "Technology and product marketing for SaaS, AI and cybersecurity businesses in India, the USA and beyond: positioning, messaging and launch communication that makes complex products clear.",
         intro: "Buyers need to understand the problem a product solves, why its approach matters and why they should trust it.\n\nWe help technology businesses connect product capabilities with customer needs through positioning, messaging, launch communication and digital experiences designed for the audiences that influence buying decisions.",
         help: [
           "SaaS and AI product positioning and messaging",
@@ -798,24 +798,24 @@ export const en: TranslationDictionary = {
     services: {
       title: "Digital Marketing, Brand Strategy & Ad Production | Little Giant Labs",
       description:
-        "Brand strategy, digital marketing, digital growth, ad production, employer branding and product marketing services in Pune and across India.",
+        "Brand strategy, digital marketing, digital growth, ad production, employer branding and product marketing services for India, the USA and beyond.",
     },
     home: {
       title: "Little Giant Labs | Brand Strategy, Digital Marketing & Ad Production",
       description:
         // Kept within 150–160 characters so search engines show it in full
-        "Pune-based brand strategy, digital marketing, digital growth and ad production studio helping B2B and consumer brands grow in Pune and across India.",
+        "Pune-based brand strategy, digital marketing, digital growth and ad production studio helping B2B and consumer brands grow in India, the USA and beyond.",
     },
     about: {
       // Already contains the brand, so app/about/page.tsx uses it as an absolute title
       title: "About - Little Giant Labs",
       description:
-        "Learn how Little Giant Labs in Pune connects brand strategy, digital marketing, digital growth and ad production for businesses across India.",
+        "Learn how Little Giant Labs in Pune connects brand strategy, digital marketing, digital growth and ad production for businesses in India, the USA and beyond.",
     },
     contact: {
       title: "Contact Us",
       description:
-        "Contact Little Giant Labs in Pune to discuss brand strategy, digital marketing, digital growth or ad production for your business across India.",
+        "Contact Little Giant Labs in Pune to discuss brand strategy, digital marketing, digital growth or ad production for your business in India, the USA or elsewhere.",
     },
     work: {
       title: "Selected Work — Brand Strategy, Digital Growth & Ad Production",

@@ -65,11 +65,7 @@ export function organizationJsonLd() {
       postalCode: "412115",
       addressCountry: "IN",
     },
-    areaServed: [
-      { "@type": "City", name: "Pune" },
-      { "@type": "AdministrativeArea", name: "Maharashtra" },
-      { "@type": "Country", name: "India" },
-    ],
+    areaServed: AREA_SERVED,
     // Official profiles: lets Google link them to this business (and show them for brand searches)
     sameAs: Object.values(siteConfig.social),
   };
@@ -137,9 +133,17 @@ export const pageLastModified = {
   "/privacy": "2026-11-10",
 } as const;
 
+/* Where the studio takes clients: based in Pune, with clients across India, in the USA and in other countries.
+   Only the office in Pune is listed as an address; other markets are served remotely. */
+export const AREA_SERVED = [
+  { "@type": "City", name: "Pune" },
+  { "@type": "Country", name: "India" },
+  { "@type": "Country", name: "United States" },
+];
+
 /** One line telling search engines and AI assistants which "Little Giant Labs" this is */
 export const DISAMBIGUATION =
-  "Little Giant Labs is a brand strategy, digital marketing, digital growth and ad production studio in Pune, India (littlegiantlabs.in), serving businesses in Pune and across India. It is a brand studio by Bhairava Media House LLP, and is not Giant Labs, Inc. (the children's app developer) or Little Giant Ladder Systems.";
+  "Little Giant Labs is a brand strategy, digital marketing, digital growth and ad production studio based in Pune, India (littlegiantlabs.in), serving businesses in India, the USA and internationally. It is a brand studio by Bhairava Media House LLP, and is not Giant Labs, Inc. (the children's app developer), Little Giant Marketing (the US insurance-agency CRM at littlegiantmarketing.com) or Little Giant Ladder Systems.";
 
 /** Serialises JSON-LD for a <script> tag, escaping "<" so the content can't close the tag early. */
 export function jsonLdScript(data: object): string {

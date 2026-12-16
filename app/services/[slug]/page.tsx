@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { ServiceDetailView } from "@/components/pages/ServiceDetailView";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { servicePillars } from "@/lib/service-pillars";
-import { jsonLdScript, socialMetadata } from "@/lib/seo";
+import { AREA_SERVED, jsonLdScript, socialMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
 // One English page per service; other slugs are 404s
@@ -44,13 +44,6 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   if (!service) notFound();
   // The service and where it sits on the site, as structured data for search engines
   const url = `${siteConfig.url}/services/${slug}`;
-  const areaServed =
-    slug === "technology-product"
-      ? { "@type": "Country", name: "India" }
-      : [
-          { "@type": "City", name: "Pune" },
-          { "@type": "Country", name: "India" },
-        ];
   const structuredData = [
     {
       "@context": "https://schema.org",
@@ -59,7 +52,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       serviceType: service.item.label,
       description: service.description,
       url,
-      areaServed,
+      areaServed: AREA_SERVED,
       provider: { "@type": "ProfessionalService", "@id": `${siteConfig.url}/#organization`, name: siteConfig.name, url: siteConfig.url },
     },
     {
