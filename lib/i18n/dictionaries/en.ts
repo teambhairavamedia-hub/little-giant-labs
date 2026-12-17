@@ -18,13 +18,13 @@ export const en: TranslationDictionary = {
   },
   home: {
     hero: {
-      eyebrow: "B2B & Technology Brand Strategy · Creative · Digital Growth",
+      eyebrow: "Digital Marketing, Branding & Growth Agency · Pune, India",
       titlePart1: "Make your brand ",
       titleEmphasis: "matter",
       titlePart2: "",
       tagline: "Strategy that shapes it. Creativity that brings it to life. Digital that moves it forward.",
       intro:
-        "We help B2B and technology businesses figure out what makes them special, show the world why it matters, and give people a reason to choose them.",
+        "Little Giant Labs is a Pune-based branding, digital marketing and digital growth agency helping B2B, technology and consumer businesses across India and globally clarify what makes them distinct and give buyers a reason to choose them.",
       discussProject: "Discuss Your Business Challenge",
       exploreWork: "Explore Selected Work",
       growthSystem: "The growth system",
@@ -75,32 +75,37 @@ export const en: TranslationDictionary = {
       eyebrow: "What we do",
       titlePart1: "Build the brand. Tell the story. ",
       titleEmphasis: "Create momentum.",
-      subheading: "We bring strategy, creative and digital execution together to help businesses communicate with clarity, stand out in their markets and build stronger connections with their audiences.",
+      subheading: "From brand positioning and ad production to full-funnel digital marketing and growth campaigns, we partner with ambitious companies in Pune, across India and internationally.",
       items: [
         {
           title: "Brand Strategy & Positioning",
           description: "Define what makes your business different, who it serves and why people should choose it.",
           alt: "Person at a desk with a notebook page mapping a strategy from problems to solutions",
+          ctaLabel: "Explore Brand Strategy",
         },
         {
           title: "Creative & Content Studio",
           description: "Turn your strategy into compelling stories and creative assets that make your brand recognisable and relevant.",
           alt: "Person holding up a tablet with a light bulb sketch, surrounded by hand-drawn ideas, brainstorm and vision bubbles",
+          ctaLabel: "Explore Creative Studio",
         },
         {
           title: "Digital Marketing & Growth",
           description: "Reach the right audiences through purposeful digital campaigns, content and channel activation.",
           alt: "Hand pointing at sales charts on a laptop screen",
+          ctaLabel: "Explore Digital Growth",
         },
         {
           title: "Employer Brand & Talent Communication",
           description: "Help organisations express their culture, communicate their employee value proposition and connect with the people they need.",
           alt: "Eight smiling colleagues giving a thumbs-up together in a glass-walled office",
+          ctaLabel: "Explore Employer Brand",
         },
         {
           title: "Technology & Product Marketing",
           description: "Connect product capabilities with customer needs and turn complex technology into clear market value.",
           alt: "Hand pointing at glowing hexagon icons beside the word Product",
+          ctaLabel: "Explore Product Marketing",
         },
       ],
       exploreLabel: "Explore service",
@@ -139,7 +144,7 @@ export const en: TranslationDictionary = {
       eyebrow: "Why Little Giant Labs",
       titlePart1: "More than a creative agency. ",
       titleEmphasis: "A partner in making your business matter.",
-      intro: "Little Giant Labs brings business thinking, brand strategy, creative storytelling and digital execution together, helping you move from understanding what makes your business valuable to communicating that value in ways people understand, remember and act on.",
+      intro: "As a strategy-led digital marketing company and branding agency in Pune, Little Giant Labs brings business thinking, brand positioning, creative storytelling and digital execution together—helping businesses across India and global markets turn clear value into measurable growth.",
       pointsHeading: "Why work with us?",
       points: [
         {
@@ -187,7 +192,7 @@ export const en: TranslationDictionary = {
     },
     finalCta: {
       title: "Have a business challenge worth solving?",
-      text: "Whether you're building a new brand, sharpening your market position or planning your next campaign, let's start with what you want to achieve.",
+      text: "Whether you're looking for a branding agency in Pune, scaling digital marketing across India or launching a new product, let's start with what you want to achieve.",
       button: "Discuss Your Business Challenge",
     },
     work: {
@@ -337,7 +342,7 @@ export const en: TranslationDictionary = {
   },
   about: {
     header: {
-      eyebrow: "About Little Giant Labs",
+      eyebrow: "About Little Giant Labs · Pune, India",
       title: "We make great businesses easier to understand and choose",
       description: "We turn business value into brands people understand, remember and choose.",
       secondaryCta: "Explore our services",
@@ -347,11 +352,11 @@ export const en: TranslationDictionary = {
       paragraphs: [
         "Great products deserve great stories. Great stories deserve to be heard.",
         "Little Giant Labs was born from a simple yet powerful realisation shared by its founders, Samir and Rajesh: there are countless great products and services out there that have the potential to make a real difference, yet many struggle to reach the people who need them. Often, the challenge isn't the quality of the offering, but how it is branded, positioned, communicated, and brought to the right audience.",
-        "That realisation sparked the creation of Little Giant Labs — a strategic brand, creative, and digital growth studio that helps businesses bring clarity to what they offer, communicate why it matters, and connect meaningfully with the people who value it.",
+        "That realisation sparked the creation of Little Giant Labs — a Pune-based branding, digital marketing and digital growth agency by Bhairava Media House LLP that helps businesses bring clarity to what they offer, communicate why it matters, and connect meaningfully with the people who value it.",
         "Samir and Rajesh, the founders and guiding force behind Little Giant Labs, bring over 50 years of combined corporate experience across startups and multinational corporations. Having evolved from hands-on engineering roles to leadership positions, they bring together a distinctive blend of technology expertise, business acumen, creative thinking, and strategic vision.",
         "Samir and Rajesh's experience spans software engineering, enterprise product development and delivery, sales, presales, business development, branding, and marketing. They have worked across diverse industries, technologies, and business environments, delivering large-scale enterprise solutions while understanding what it takes to build, position, and grow successful businesses.",
         "This combination of technology, creativity, and business strategy shapes the way Little Giant Labs works. We look beyond just creating brands or delivering marketing collateral. We focus on understanding the business, discovering what makes an offering valuable, crafting its story, and building meaningful connections with the audiences that matter.",
-        "Today, Little Giant Labs works with B2B and technology businesses, from startups to established enterprises, to clarify what they offer, position it for the people who make buying decisions and communicate it with confidence.",
+        "Today, from our studio in Pune, Maharashtra, Little Giant Labs works with B2B, technology and consumer businesses across India, the USA and global markets—from startups to established enterprises—to clarify what they offer, position it for decision-makers and drive sustained digital growth.",
       ],
     },
     purpose: {
@@ -420,11 +425,35 @@ export const en: TranslationDictionary = {
     heading: "Good marketing starts with a *clear business strategy.*",
     quote: "“We don't start by selling a list of services. We start by understanding the outcome you need, then bring together the right mix of strategy, creative and execution to get there.”",
     approach: "Each solution is tailored to your needs, with success measured by the impact it creates, not just the deliverables we produce.",
-    intro: "Whether you need to clarify your positioning, build a distinctive brand, create compelling content or activate a digital growth programme, the work is shaped around your business objectives.",
+    intro: "As a Pune-based digital marketing company and branding agency serving clients across India, the USA and beyond, we shape every engagement—from brand positioning and ad production to digital growth campaigns—around your business objectives.",
     jumpLabel: "Jump to a service",
     helpLabel: "What we can help with",
     outcomeLabel: "The outcome",
     fitLabel: "A good fit if…",
+    faqEyebrow: "Frequently asked questions",
+    faqTitle: "Working with our Pune & India *digital marketing team.*",
+    faqs: [
+      {
+        question: "Where is Little Giant Labs based, and do you work with clients outside Pune?",
+        answer: "Our studio is located at Delta Square on Paud Road in Bhugaon, Pune, Maharashtra. Alongside Pune businesses, we regularly partner remotely with companies across Mumbai, Bengaluru, Delhi NCR, other Indian cities, the USA and international markets.",
+      },
+      {
+        question: "What sets Little Giant Labs apart from a typical digital marketing agency?",
+        answer: "We start with business strategy before campaign execution. Led by founders with over 50 years of combined corporate and technology leadership, we connect brand positioning, creative and ad production, and digital growth so every channel reinforces one clear message.",
+      },
+      {
+        question: "Can we start with branding or a single campaign before a full digital growth engagement?",
+        answer: "Yes. Every engagement is structured around your immediate business goal—whether that is brand strategy and visual identity, commercial ad production, employer branding, product marketing, or an ongoing digital marketing and growth programme.",
+      },
+      {
+        question: "What types of businesses do you work with?",
+        answer: "We work with startups, growing companies and established enterprises across B2B, SaaS, AI, cybersecurity, BFSI, industrial products and consumer brands.",
+      },
+      {
+        question: "How do we get started with an enquiry?",
+        answer: "Share your objectives through our Contact page enquiry form or book a short discovery call directly. We review your context first and come prepared to discuss practical next steps.",
+      },
+    ],
     capabilities: {
       eyebrow: "Services",
       titlePart1: "Services",
@@ -501,10 +530,11 @@ export const en: TranslationDictionary = {
       {
         label: "Brand Strategy",
         title: "Know what makes you different *and make it matter.*",
-        seoTitle: "Brand Strategy & Positioning Services in Pune & India",
+        pageHeading: "Branding & Brand Strategy *Agency in Pune*",
+        seoTitle: "Branding & Brand Strategy Agency in Pune",
         seoDescription:
-          "Brand strategy and positioning services for India, the USA and beyond: brand discovery, competitor positioning, messaging and brand architecture by Little Giant Labs.",
-        intro: "When a business cannot clearly articulate its value, even great products and services can struggle to stand out. We help you define your positioning, sharpen your story and create a foundation for consistent brand communication.",
+          "Partner with a strategy-led branding agency in Pune serving India and global markets: brand positioning, identity, messaging and brand architecture.",
+        intro: "When a business cannot clearly articulate its value, even great products and services can struggle to stand out. As a strategy-led branding agency in Pune working with businesses across India and globally, we help you define your positioning, sharpen your story and create a foundation for consistent brand communication.",
         help: [
           "Brand discovery and strategic assessment",
           "Market and competitor positioning",
@@ -516,14 +546,29 @@ export const en: TranslationDictionary = {
         outcome: "A clearer brand direction, stronger messaging and a shared understanding of how your business should be positioned and communicated.",
         fit: "You are launching a business, entering a new market, evolving your brand or struggling to explain why customers should choose you.",
         cta: "Discuss Your Business Challenge",
+        faqs: [
+          {
+            question: "What does a brand strategy engagement with Little Giant Labs include?",
+            answer: "Depending on your stage, engagements cover brand discovery, competitive positioning, value proposition and messaging frameworks, brand architecture and a practical communication direction your internal and creative teams can execute consistently.",
+          },
+          {
+            question: "Do you work as a branding agency only in Pune or across India?",
+            answer: "We are based in Pune, Maharashtra and partner with founders, marketing leaders and enterprises across India, the USA and international markets through in-person and remote workshops.",
+          },
+          {
+            question: "Can you also build our visual identity and launch campaigns after strategy?",
+            answer: "Yes. Our Creative & Content Studio and Digital Growth teams work directly alongside strategy so your positioning carries seamlessly into brand identity, website messaging, films and campaigns.",
+          },
+        ],
       },
       {
         label: "Creative & Content",
         title: "Make your brand recognisable, *relevant and memorable.*",
-        seoTitle: "Ad Production, Brand Films & Creative Studio in Pune & India",
+        pageHeading: "Creative Studio & *Ad Production in Pune*",
+        seoTitle: "Creative Studio & Ad Production in Pune",
         seoDescription:
-          "Creative studio and ad production services for India, the USA and beyond: brand identity, commercial ad films, corporate video and campaign creative.",
-        intro: "A strong strategy needs an equally strong expression. We turn brand direction into creative ideas, ad production, films and content that help your business show up consistently across the places your audience encounters it.",
+          "Creative studio and ad production agency in Pune serving India and global brands: brand films, commercial ad shoots, visual identity and campaign creative.",
+        intro: "A strong strategy needs an equally strong expression. Backed by Bhairava Media House LLP in Pune, we turn brand direction into creative ideas, commercial ad production, brand films and content that help your business stand out across India and global digital channels.",
         help: [
           "Creative concept development and art direction",
           "Brand identity and visual communication",
@@ -536,14 +581,29 @@ export const en: TranslationDictionary = {
         outcome: "A more coherent brand experience, more distinctive communication and creative assets built around a clear message.",
         fit: "Your brand looks inconsistent, your message lacks distinction or your campaigns need a clearer creative idea.",
         cta: "Discuss Your Business Challenge",
+        faqs: [
+          {
+            question: "What types of video and ad production do you handle in Pune and across India?",
+            answer: "We conceptualise and produce commercial ad films, corporate and employer brand videos, product launch films, podcasts, motion graphics and social-first campaign assets tailored to each distribution channel.",
+          },
+          {
+            question: "How does creative production connect with our marketing goals?",
+            answer: "Every script, visual system and campaign concept starts from your positioning and buyer audience—so assets are designed to hold attention and support concrete business outcomes rather than existing as one-off visuals.",
+          },
+          {
+            question: "Can we engage your creative studio for a standalone campaign or visual refresh?",
+            answer: "Yes. We work on both standalone campaign or brand-identity projects and integrated retainers that combine creative production with digital distribution.",
+          },
+        ],
       },
       {
         label: "Digital Growth",
         title: "Turn your strategy into *meaningful audience engagement.*",
-        seoTitle: "Digital Marketing & Digital Growth Services in Pune & India",
+        pageHeading: "Digital Marketing & *Digital Growth Agency*",
+        seoTitle: "Digital Marketing & Growth Agency in Pune",
         seoDescription:
-          "Digital marketing and digital growth services for India, the USA and beyond: campaign strategy, paid media management, social activation and conversion optimisation.",
-        intro: "Digital marketing works best when the audience, message, channel and business objective are aligned. We help translate your strategy into focused digital activity and use relevant performance signals to inform what happens next.",
+          "Strategy-led digital marketing company and digital growth agency in Pune helping brands across India and globally with paid media, social and conversion growth.",
+        intro: "Digital marketing works best when the audience, message, channel and business objective are aligned. As a digital marketing company and digital growth agency in Pune serving clients across India and internationally, we translate brand strategy into focused campaigns and use real performance signals to guide what scales next.",
         help: [
           "Digital campaign strategy and planning",
           "Social media and content activation",
@@ -555,14 +615,29 @@ export const en: TranslationDictionary = {
         outcome: "More focused campaigns, better alignment between message and audience, and clearer insight into what is working and where to improve.",
         fit: "Your digital activity lacks a coherent strategy, campaigns are disconnected or you need a clearer way to evaluate marketing effectiveness.",
         cta: "Discuss Your Business Challenge",
+        faqs: [
+          {
+            question: "How is a digital growth agency different from a traditional digital marketing company?",
+            answer: "Instead of running isolated ads or social calendars, we align positioning, landing-page messaging, creative production, paid media and performance review into one connected growth system aimed at qualified enquiries and measurable business impact.",
+          },
+          {
+            question: "Do you handle digital marketing for businesses outside Pune?",
+            answer: "Yes. While our studio is based in Pune, we plan and manage digital marketing and growth campaigns for B2B, technology and consumer brands across India, the USA and global markets.",
+          },
+          {
+            question: "How do you measure digital marketing performance?",
+            answer: "Before launch, we align on the metrics that matter to your business—such as qualified enquiries, campaign engagement, conversion efficiency and audience reach—and review performance regularly to refine creative, targeting and messaging.",
+          },
+        ],
       },
       {
         label: "Employer Brand",
         title: "Help the right people see *why they should work with you.*",
-        seoTitle: "Employer Brand & Recruitment Marketing Services in Pune & India",
+        pageHeading: "Employer Branding & *Talent Communication*",
+        seoTitle: "Employer Branding Agency in Pune & India",
         seoDescription:
-          "Employer branding and recruitment marketing for India, the USA and beyond: EVP messaging, corporate recruitment films and talent campaigns.",
-        intro: "The way an organisation communicates its culture and opportunities influences how prospective employees perceive it. We help businesses articulate their employer story and translate it into recruitment and talent communication.",
+          "Employer branding and talent communication agency in Pune serving organisations across India: EVP messaging, recruitment films and hiring campaigns.",
+        intro: "The way an organisation communicates its culture and opportunities influences how prospective employees perceive it. From campus hiring drives across India to specialist technology recruitment in Pune and beyond, we help organisations articulate their employer story and turn it into authentic talent communication.",
         help: [
           "Employer brand positioning and messaging",
           "Employee value proposition communication",
@@ -574,14 +649,29 @@ export const en: TranslationDictionary = {
         outcome: "A clearer employer narrative and more consistent communication with the people your organisation wants to attract.",
         fit: "You are scaling your team, launching a recruitment campaign or need to communicate your culture and employee proposition more effectively.",
         cta: "Discuss Your Business Challenge",
+        faqs: [
+          {
+            question: "Who benefits most from employer branding and recruitment marketing?",
+            answer: "Growing technology firms, BFSI institutions and enterprises competing for skilled talent in Pune and across India—especially during campus programmes, leadership hiring or rapid team expansion.",
+          },
+          {
+            question: "What deliverables are included in an employer brand engagement?",
+            answer: "Work typically spans EVP messaging, employee and leadership stories, recruitment films, social hiring campaigns, internal communication programmes and careers-page copy.",
+          },
+          {
+            question: "Can you support pan-India recruitment and campus campaigns?",
+            answer: "Yes. We have developed multi-stage national campus and employee communication campaigns—such as our work with IDFC FIRST Bank—designed to attract and engage candidates across India.",
+          },
+        ],
       },
       {
         label: "Technology & Product Marketing",
         title: "Great technology doesn't automatically translate into *clear market value.*",
-        seoTitle: "Technology & Product Marketing Services",
+        pageHeading: "B2B Technology & *Product Marketing*",
+        seoTitle: "B2B Technology & Product Marketing Agency",
         seoDescription:
-          "Technology and product marketing for SaaS, AI and cybersecurity businesses in India, the USA and beyond: positioning, messaging and launch communication that makes complex products clear.",
-        intro: "Buyers need to understand the problem a product solves, why its approach matters and why they should trust it.\n\nWe help technology businesses connect product capabilities with customer needs through positioning, messaging, launch communication and digital experiences designed for the audiences that influence buying decisions.",
+          "Technology and product marketing agency for SaaS, AI and cybersecurity companies in India, the USA and beyond: positioning, GTM messaging and launches.",
+        intro: "Buyers need to understand the problem a product solves, why its approach matters and why they should trust it.\n\nLed by founders with deep software engineering and enterprise product leadership, we help SaaS, AI, cloud and cybersecurity companies in Pune, across India, the USA and globally translate complex capabilities into clear positioning, launch messaging and B2B buyer enablement.",
         help: [
           "SaaS and AI product positioning and messaging",
           "Product launches and go-to-market communication",
@@ -592,6 +682,20 @@ export const en: TranslationDictionary = {
           "Customer stories and case-study development",
         ],
         cta: "Discuss Your Business Challenge",
+        faqs: [
+          {
+            question: "Why work with Little Giant Labs for B2B SaaS, AI or cybersecurity marketing?",
+            answer: "Our founders bring decades of hands-on engineering, presales and enterprise product leadership—meaning we understand technical architectures and complex buyer committees without needing endless translation.",
+          },
+          {
+            question: "Do you work with Indian technology companies targeting US and global buyers?",
+            answer: "Yes. Many technology companies based in Pune, Bengaluru and across India sell into the USA and international markets, and we build positioning, website copy and GTM assets written for global enterprise buyers.",
+          },
+          {
+            question: "Can you align product marketing with our sales and digital growth teams?",
+            answer: "Yes. We structure product narratives so website messaging, pitch decks, case studies and digital demand campaigns all speak the same buyer-focused language.",
+          },
+        ],
       },
     ],
   },
@@ -602,7 +706,7 @@ export const en: TranslationDictionary = {
       description: "Whether you're building a new brand, strengthening your market position or planning your next campaign, we'd like to understand your challenge.",
     },
     sidebar: {
-      intro: "Share a little about your business and what you need help with. We'll use that context to explore whether Little Giant Labs is the right partner for your project.",
+      intro: "Based in Bhugaon, Pune and working with businesses across India and internationally—share a little about your goals so we can explore how our branding, creative and digital growth team can help.",
       stepsLabel: "What happens next",
       steps: [
         "Tell us about your business and objectives.",
@@ -796,31 +900,31 @@ export const en: TranslationDictionary = {
   },
   seo: {
     services: {
-      title: "Digital Marketing, Brand Strategy & Ad Production | Little Giant Labs",
+      title: "Digital Marketing, Branding & Growth Agency | Little Giant Labs",
       description:
-        "Brand strategy, digital marketing, digital growth, ad production, employer branding and product marketing services for India, the USA and beyond.",
+        "Full-service digital marketing company and branding agency in Pune serving India and global markets: brand strategy, ad production, paid media and growth.",
     },
     home: {
-      title: "Little Giant Labs | Brand Strategy, Digital Marketing & Ad Production",
+      title: "Little Giant Labs | Digital Marketing & Branding Agency, Pune",
       description:
         // Kept within 150–160 characters so search engines show it in full
-        "Pune-based brand strategy, digital marketing, digital growth and ad production studio helping B2B and consumer brands grow in India, the USA and beyond.",
+        "Pune-based digital marketing, branding and digital growth agency helping B2B, tech and consumer brands across India and globally turn attention into revenue.",
     },
     about: {
       // Already contains the brand, so app/about/page.tsx uses it as an absolute title
-      title: "About - Little Giant Labs",
+      title: "About Little Giant Labs — Digital Marketing & Branding Agency, Pune",
       description:
-        "Learn how Little Giant Labs in Pune connects brand strategy, digital marketing, digital growth and ad production for businesses in India, the USA and beyond.",
+        "Meet Little Giant Labs, a Pune-based digital marketing and branding agency with 50+ years of founder experience helping businesses across India and globally.",
     },
     contact: {
-      title: "Contact Us",
+      title: "Contact — Digital Marketing Agency in Pune",
       description:
-        "Contact Little Giant Labs in Pune to discuss brand strategy, digital marketing, digital growth or ad production for your business in India, the USA or elsewhere.",
+        "Contact Little Giant Labs in Pune to discuss branding, digital marketing, digital growth or ad production for your business in Pune, across India or globally.",
     },
     work: {
-      title: "Selected Work — Brand Strategy, Digital Growth & Ad Production",
+      title: "Selected Work — Branding & Digital Marketing",
       description:
-        "Selected brand strategy, employer branding, ad production and digital growth work by Little Giant Labs for enterprise, technology and consumer brands across India.",
+        "Explore brand strategy, employer branding, ad production and digital marketing work by Little Giant Labs for enterprise, tech and consumer brands across India.",
     },
     applicationReceived: {
       title: "Application Received",

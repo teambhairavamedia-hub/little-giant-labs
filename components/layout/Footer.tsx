@@ -4,8 +4,9 @@ import { useEffect, useState, type MouseEvent } from "react";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { siteConfig } from "@/lib/site";
+import { servicePillars } from "@/lib/service-pillars";
 import { Section } from "@/components/ui/Section";
-import { ClockIcon, InstagramIcon, LinkedInIcon, MailIcon, PinIcon, XIcon, YouTubeIcon } from "@/components/ui/Icons";
+import { ClockIcon, InstagramIcon, LinkedInIcon, MailIcon, PhoneIcon, PinIcon, XIcon, YouTubeIcon } from "@/components/ui/Icons";
 import { useI18n } from "@/lib/i18n/context";
 import { getLocalizedPath } from "@/lib/i18n/config";
 import { openConsentSettings } from "@/lib/consent";
@@ -201,6 +202,14 @@ export function Footer() {
                 ))}
               </address>
             </a>
+            <a
+              href={`tel:+${siteConfig.whatsapp.number}`}
+              className="inline-flex items-center gap-2.5 text-[0.875rem] font-medium text-lgl-fg/80 transition-colors hover:text-lgl-fg mt-1"
+              style={{ fontFamily: "var(--font-dm-sans), sans-serif" }}
+            >
+              <PhoneIcon size={15} className="shrink-0 text-lgl-gold/80" />
+              {siteConfig.whatsapp.display}
+            </a>
             {localTime && (
               <p
                 className="inline-flex items-center gap-2.5 text-[0.8125rem] font-medium text-lgl-fg/70 tabular-nums mt-1"
@@ -212,6 +221,29 @@ export function Footer() {
             )}
           </div>
         </div>
+
+        {/* Direct links to core service pages and portfolio for clear discovery and internal linking */}
+        {locale === "en" && (
+          <nav
+            aria-label="Services and portfolio"
+            className="relative z-10 mb-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-lgl-fg/5 pt-6 text-[0.8125rem] font-medium text-lgl-fg/75"
+            style={{ fontFamily: "var(--font-dm-sans), sans-serif" }}
+          >
+            <span className="label-eyebrow text-lgl-fg/60 mr-1">Capabilities</span>
+            {servicePillars.map(({ slug }, index) => (
+              <Link
+                key={slug}
+                href={`/services/${slug}`}
+                className="transition-colors hover:text-lgl-gold"
+              >
+                {dict.servicesPage.items[index]?.label ?? slug}
+              </Link>
+            ))}
+            <Link href="/work" className="transition-colors hover:text-lgl-gold">
+              Portfolio
+            </Link>
+          </nav>
+        )}
 
         {/* Bottom copyright & compliance */}
         <div className="relative pt-8 border-t border-lgl-fg/5 flex flex-col gap-4 z-10">

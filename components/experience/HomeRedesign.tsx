@@ -51,6 +51,7 @@ export function HomeRedesign() {
 
   const contactHref = getLocalizedPath("/contact", locale);
   const servicesHref = getLocalizedPath("/services", locale);
+  const workHref = getLocalizedPath("/work", locale);
   // Each service has its own page in English; translated pages keep linking to the section on the Services page
   const serviceHref = (slug: string) => (locale === "en" ? `/services/${slug}` : `${servicesHref}#${slug}`);
 
@@ -189,7 +190,7 @@ export function HomeRedesign() {
                     <h3>{stripStop(item.title)}</h3>
                     <p>{item.description}</p>
                     <Link className="offer-link" href={serviceHref(pillar.slug)}>
-                      {whatWeDo.exploreLabel} <span aria-hidden="true">→</span>
+                      {item.ctaLabel ?? whatWeDo.exploreLabel} <span aria-hidden="true">→</span>
                     </Link>
                   </div>
                 </li>
@@ -256,7 +257,15 @@ export function HomeRedesign() {
                 <em>{headingText(workDict.titleEmphasis)}</em>
               </h2>
             </div>
-            <p>{workDict.subheading}</p>
+            <div>
+              <p>{workDict.subheading}</p>
+              <Link
+                href={workHref}
+                className="mt-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-lgl-gold underline-offset-4 hover:underline"
+              >
+                {locale === "en" ? "Explore full portfolio" : workDict.eyebrow} <span aria-hidden="true">→</span>
+              </Link>
+            </div>
           </div>
           <WorkCarousel>
             {projects.map((project, index) => (

@@ -62,6 +62,8 @@ export interface TranslationDictionary {
         title: string;
         description: string;
         alt: string;
+        /* Optional concise, keyword-specific link label for the homepage service card */
+        ctaLabel?: string;
       }>;
       exploreLabel: string;
       ctaTitle: string;
@@ -190,6 +192,9 @@ export interface TranslationDictionary {
     helpLabel: string;
     outcomeLabel: string;
     fitLabel: string;
+    faqEyebrow?: string;
+    faqTitle?: string;
+    faqs?: Array<{ question: string; answer: string }>;
     /* Capability cards (moved from the About page), rendered by ServiceGrid */
     capabilities: {
       eyebrow: string;
@@ -212,6 +217,8 @@ export interface TranslationDictionary {
     items: Array<{
       label: string;
       title: string;
+      /* Optional keyword-aligned H1 used on the service's dedicated /services/[slug] page */
+      pageHeading?: string;
       /* Paragraphs separated by a blank line */
       intro: string;
       /* Custom page title (before "| Little Giant Labs") for the service's own page */
@@ -222,6 +229,7 @@ export interface TranslationDictionary {
       outcome?: string;
       fit?: string;
       cta: string;
+      faqs?: Array<{ question: string; answer: string }>;
     }>;
   };
   contact: {

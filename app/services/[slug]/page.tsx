@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { ServiceDetailView } from "@/components/pages/ServiceDetailView";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { servicePillars } from "@/lib/service-pillars";
-import { AREA_SERVED, jsonLdScript, socialMetadata } from "@/lib/seo";
+import { AREA_SERVED, faqJsonLd, jsonLdScript, socialMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
 // One English page per service; other slugs are 404s
@@ -42,18 +42,39 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const service = findService(slug);
   if (!service) notFound();
-  // The service and where it sits on the site, as structured data for search engines
+  // The service, its webpage, breadcrumb trail and visible FAQs as structured data for search engines
   const url = `${siteConfig.url}/services/${slug}`;
+  const serviceName = service.item.seoTitle ?? service.item.label;
   const structuredData = [
     {
       "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${url}#webpage`,
+      url,
+      name: `${serviceName} | ${siteConfig.name}`,
+      description: service.description,
+      inLanguage: "en-IN",
+      isPartOf: { "@type": "WebSite", "@id": `${siteConfig.url}/#website`, name: siteConfig.name, url: siteConfig.url },
+      mainEntity: { "@id": `${url}#service` },
+    },
+    {
+      "@context": "https://schema.org",
       "@type": "Service",
-      name: service.item.label,
+      "@id": `${url}#service`,
+      name: serviceName,
       serviceType: service.item.label,
       description: service.description,
       url,
       areaServed: AREA_SERVED,
       provider: { "@type": "ProfessionalService", "@id": `${siteConfig.url}/#organization`, name: siteConfig.name, url: siteConfig.url },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: `${service.item.label} Capabilities`,
+        itemListElement: service.item.help.map((capability) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name: capability },
+        })),
+      },
     },
     {
       "@context": "https://schema.org",
@@ -64,6 +85,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         { "@type": "ListItem", position: 3, name: service.item.label, item: url },
       ],
     },
+    ...(service.item.faqs?.length ? [faqJsonLd(service.item.faqs)] : []),
   ];
   return (
     <>

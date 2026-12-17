@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
+
+export const metadata: Metadata = {
+  title: "Page Not Found",
+  description: "The requested page could not be found on Little Giant Labs.",
+  robots: { index: false, follow: true },
+};
 
 export default function NotFound() {
   return (
@@ -13,14 +20,28 @@ export default function NotFound() {
             Page not <span className="text-lgl-sage">found</span>
           </h1>
           <p className="mt-8 max-w-2xl text-base leading-relaxed text-lgl-soft">
-            The requested page does not exist or has been moved. Check the URL or return to the main website.
+            The requested page does not exist or has been moved. Check the URL or explore our main pages below.
           </p>
-          <Link
-            href="/"
-            className="mt-10 inline-flex min-h-12 items-center border border-lgl-line px-6 text-xs font-semibold uppercase tracking-[.16em] text-lgl-fg transition-colors hover:border-[#C5A059] hover:text-lgl-gold cursor-pointer"
-          >
-            Return to the main website <span aria-hidden="true" className="ml-4">↗</span>
-          </Link>
+          <div className="mt-10 flex flex-wrap gap-4">
+            <Link
+              href="/"
+              className="inline-flex min-h-12 items-center border border-lgl-line px-6 text-xs font-semibold uppercase tracking-[.16em] text-lgl-fg transition-colors hover:border-[#C5A059] hover:text-lgl-gold cursor-pointer"
+            >
+              Return to Home <span aria-hidden="true" className="ml-4">↗</span>
+            </Link>
+            <Link
+              href="/services"
+              className="inline-flex min-h-12 items-center border border-lgl-line/40 px-6 text-xs font-semibold uppercase tracking-[.16em] text-lgl-fg/85 transition-colors hover:border-[#C5A059] hover:text-lgl-gold cursor-pointer"
+            >
+              Our Services <span aria-hidden="true" className="ml-4">→</span>
+            </Link>
+            <Link
+              href="/contact"
+              className="inline-flex min-h-12 items-center border border-lgl-line/40 px-6 text-xs font-semibold uppercase tracking-[.16em] text-lgl-fg/85 transition-colors hover:border-[#C5A059] hover:text-lgl-gold cursor-pointer"
+            >
+              Contact Us <span aria-hidden="true" className="ml-4">→</span>
+            </Link>
+          </div>
         </div>
       </Container>
     </main>

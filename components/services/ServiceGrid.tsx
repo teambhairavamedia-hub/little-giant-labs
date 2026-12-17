@@ -1,14 +1,16 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { CheckIcon, ChipIcon, DiamondIcon, FilmIcon, HandshakeIcon, TrendIcon } from "@/components/ui/Icons";
 import { stripStop } from "@/components/ui/accentTitle";
 import { useI18n } from "@/lib/i18n/context";
+import { servicePillars } from "@/lib/service-pillars";
 
 const serviceIcons = [DiamondIcon, FilmIcon, TrendIcon, HandshakeIcon, ChipIcon];
 
 export function ServiceGrid() {
-  const { dict } = useI18n();
+  const { dict, locale } = useI18n();
   const { services, capabilitiesLabel, outcomeLabel } = dict.servicesPage.capabilities;
 
   const containerVariants = {
@@ -62,7 +64,16 @@ export function ServiceGrid() {
                 className="mt-6 text-xl md:text-2xl font-bold tracking-tight text-[var(--theme-fg)]"
                 style={{ fontFamily: "var(--font-manrope), sans-serif" }}
               >
-                {stripStop(service.title)}
+                {locale === "en" && servicePillars[index] ? (
+                  <Link
+                    href={`/services/${servicePillars[index].slug}`}
+                    className="text-inherit no-underline transition-colors hover:text-lgl-gold"
+                  >
+                    {stripStop(service.title)}
+                  </Link>
+                ) : (
+                  stripStop(service.title)
+                )}
               </h3>
 
               {service.tagline && (

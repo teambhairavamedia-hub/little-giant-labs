@@ -6,6 +6,7 @@ import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { ServiceGrid } from "@/components/services/ServiceGrid";
 import { ServiceFeaturedWork } from "@/components/services/ServiceFeaturedWork";
+import { ServiceFaqSection } from "@/components/services/ServiceFaqSection";
 import { Section } from "@/components/ui/Section";
 import { Card } from "@/components/ui/Card";
 import { accentTitle } from "@/components/ui/accentTitle";
@@ -27,10 +28,11 @@ const headingClass =
   "text-balance text-[clamp(1.875rem,4.4vw,3.25rem)] font-normal leading-[1.04] tracking-[-0.04em] text-lgl-fg";
 
 export function ServicesPageView() {
-  const { dict } = useI18n();
+  const { dict, locale } = useI18n();
   const page = dict.servicesPage;
   const { capabilities } = page;
   const intro = dict.home.whatWeDo;
+  const contactHref = getLocalizedPath("/contact", locale);
 
   return (
     <main className="services-page [&_:is(h1,h2,h3)]:[overflow-wrap:break-word]">
@@ -120,6 +122,16 @@ export function ServicesPageView() {
           </div>
         </Container>
       </Section>
+
+      {page.faqs && page.faqs.length > 0 && (
+        <ServiceFaqSection
+          eyebrow={page.faqEyebrow ?? "Frequently asked questions"}
+          title={page.faqTitle ?? "Common questions about *our services.*"}
+          items={page.faqs}
+          contactHref={contactHref}
+          background={page.items.length % 2 === 0 ? "var(--lgl-section)" : "var(--lgl-bg)"}
+        />
+      )}
     </main>
   );
 }
@@ -150,13 +162,20 @@ export function ServicePillarSection({ index, headingLevel = "h2" }: { index: nu
           <Heading className={`mt-5 ${pillarHeadingClass}`} style={pillarHeadingStyle}>
             {/* On the English Services page the heading links to the service's own page (those exist in English only) */}
             {headingLevel === "h2" && locale === "en" ? (
-              <Link href={`/services/${pillar.slug}`} className="text-inherit no-underline">
+              <Link href={`/services/${pillar.slug}`} className="text-inherit no-underline transition-colors hover:text-lgl-gold">
                 {accentTitle(item.title)}
               </Link>
+            ) : headingLevel === "h1" && item.pageHeading ? (
+              accentTitle(item.pageHeading)
             ) : (
               accentTitle(item.title)
             )}
           </Heading>
+          {headingLevel === "h1" && item.pageHeading && (
+            <p className="mt-4 max-w-3xl text-lg leading-[1.55] text-lgl-fg/80 md:text-xl">
+              {accentTitle(item.title)}
+            </p>
+          )}
         </div>
         <div className="mt-8 grid grid-cols-[minmax(0,1fr)] gap-10 md:mt-10 lg:grid-cols-2 lg:gap-16">
           <div className={index % 2 === 1 ? "lg:order-2" : undefined}>
@@ -209,10 +228,21 @@ export function ServicePillarSection({ index, headingLevel = "h2" }: { index: nu
               </div>
             )}
 
-            <Link href={contactHref} className={`lgl-gold-cta ${pillBase} mt-10 hover:opacity-85`} style={pillFont}>
-              {item.cta}
-              <span aria-hidden="true">→</span>
-            </Link>
+            <div className="mt-10 flex flex-wrap items-center gap-4">
+              <Link href={contactHref} className={`lgl-gold-cta ${pillBase} hover:opacity-85`} style={pillFont}>
+                {item.cta}
+                <span aria-hidden="true">→</span>
+              </Link>
+              {headingLevel === "h2" && locale === "en" && (
+                <Link
+                  href={`/services/${pillar.slug}`}
+                  className="inline-flex min-h-12 items-center gap-2 rounded-full border border-lgl-fg/20 px-5 text-xs font-semibold uppercase tracking-[0.14em] text-lgl-fg/85 transition-colors hover:border-lgl-gold hover:text-lgl-gold"
+                  style={pillFont}
+                >
+                  Explore {item.label} <span aria-hidden="true">→</span>
+                </Link>
+              )}
+            </div>
           </div>
         </div>
       </Container>
