@@ -7,6 +7,7 @@ import { ContactForm } from "@/components/contact/ContactForm";
 import { ClockIcon, CompassIcon, DocumentIcon, HandshakeIcon, PenToolIcon, SearchIcon, TrendIcon } from "@/components/ui/Icons";
 import { accentTitle } from "@/components/ui/accentTitle";
 import { useI18n } from "@/lib/i18n/context";
+import { getLocalizedPath } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { CALENDLY_BASE_URL } from "@/lib/calendly";
 import { siteConfig } from "@/lib/site";
@@ -64,8 +65,10 @@ function ContactHeroVisual() {
 }
 
 export function ContactPageView() {
-  const { dict } = useI18n();
+  const { dict, locale } = useI18n();
   const bookCall = dict.contact.sidebar.bookCall ?? getDictionary("en").contact.sidebar.bookCall!;
+  const servicesHref = getLocalizedPath("/services", locale);
+  const workHref = getLocalizedPath("/work", locale);
 
   return (
     <main className="min-h-screen bg-lgl-bg text-lgl-fg">
@@ -145,6 +148,14 @@ export function ContactPageView() {
               </div>
               <div className="mt-8 border-t border-lgl-line/30 pt-5 text-[11px] font-semibold uppercase tracking-[.22em] text-lgl-soft">
                 {dict.contact.sidebar.tagline}
+              </div>
+              <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-xs font-semibold uppercase tracking-[.14em] text-lgl-gold">
+                <Link href={servicesHref} className="underline-offset-4 hover:underline">
+                  {dict.nav.services} →
+                </Link>
+                <Link href={workHref} className="underline-offset-4 hover:underline">
+                  {dict.nav.ourWork} →
+                </Link>
               </div>
               {/* The office address lives in the footer only */}
             </aside>

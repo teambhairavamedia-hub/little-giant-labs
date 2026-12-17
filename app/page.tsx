@@ -6,10 +6,10 @@ import { jsonLdScript, organizationJsonLd, socialMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
 // What a shared link to the homepage shows
-const shareTitle = "Little Giant Labs — Brand Strategy, Digital Marketing, Growth & Ad Production";
+const shareTitle = "Little Giant Labs — Digital Marketing, Branding & Growth Agency in Pune";
 const shareDescription =
   // Kept near 150 characters so link previews and search engines show it in full
-  "Pune-based brand strategy, digital marketing, digital growth and ad production studio helping businesses grow in India, the USA and beyond.";
+  "Pune-based digital marketing, branding and digital growth agency helping B2B, tech and consumer brands grow across India, the USA and beyond.";
 
 export async function generateMetadata(): Promise<Metadata> {
   const dict = getDictionary("en");
@@ -35,15 +35,29 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-// The business and the website, as structured data for search engines
+// The business, website and homepage, as structured data for search engines
 const structuredData = [
   organizationJsonLd(),
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${siteConfig.url}/#website`,
     name: siteConfig.name,
     url: siteConfig.url,
+    description: siteConfig.description,
+    inLanguage: "en-IN",
     publisher: { "@id": `${siteConfig.url}/#organization` },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${siteConfig.url}/#webpage`,
+    url: siteConfig.url,
+    name: shareTitle,
+    description: shareDescription,
+    inLanguage: "en-IN",
+    isPartOf: { "@id": `${siteConfig.url}/#website` },
+    about: { "@id": `${siteConfig.url}/#organization` },
   },
 ];
 

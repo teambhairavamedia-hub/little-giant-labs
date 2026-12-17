@@ -6,7 +6,7 @@ import { siteConfig } from "@/lib/site";
 /* The preview image for shared links (WhatsApp, LinkedIn, X, Slack…) on every page. Built once at build time.
    Everything sits in the centre 630×630 square: WhatsApp's compact preview crops the image to that square, while
    the large preview and other apps show the whole 1200×630 image. */
-export const alt = `${siteConfig.name}: a strategic brand, creative, and digital growth studio`;
+export const alt = `${siteConfig.name} — Digital Marketing, Branding & Digital Growth Agency in Pune, India`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -41,7 +41,7 @@ export default async function OpenGraphImage() {
             color: "rgba(248,246,240,.92)",
           }}
         >
-          A strategic brand, creative, and digital growth studio
+          Digital Marketing, Branding & Growth Agency · Pune, India
         </div>
       </div>
     ),

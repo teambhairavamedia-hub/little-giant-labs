@@ -121,6 +121,7 @@ export function AboutPageView() {
   const { header, story, purpose, approach, engagement, cta } = dict.about;
   const contactHref = getLocalizedPath("/contact", locale);
   const servicesHref = getLocalizedPath("/services", locale);
+  const workHref = getLocalizedPath("/work", locale);
 
 
   /* Scroll-reveal for content blocks; disabled entirely for reduced-motion users */
@@ -191,17 +192,28 @@ export function AboutPageView() {
             transition={{ duration: 0.7, ease: easeOut }}
           >
             <span aria-hidden="true" className="h-0.5 w-16 rounded-full bg-gradient-to-r from-lgl-gold/0 via-lgl-gold to-lgl-gold/0" />
+            <p className="home-eyebrow justify-center" style={{ marginTop: "1.5rem" }}>{header.eyebrow}</p>
             {/* Serif italic with a fg → gold sweep, echoing the homepage hero's "Brands" accent */}
             <h1
-              className="mt-7 max-w-[20ch] text-balance bg-[linear-gradient(100deg,var(--lgl-fg)_30%,var(--lgl-gold)_100%)] bg-clip-text pb-1 pr-[0.08em] text-[1.875rem] font-normal italic leading-[1.2] tracking-[-0.015em] text-transparent [box-decoration-break:clone] sm:text-[2.375rem] md:text-[2.875rem] lg:text-[3.375rem]"
+              className="mt-5 max-w-[20ch] text-balance bg-[linear-gradient(100deg,var(--lgl-fg)_30%,var(--lgl-gold)_100%)] bg-clip-text pb-1 pr-[0.08em] text-[1.875rem] font-normal italic leading-[1.2] tracking-[-0.015em] text-transparent [box-decoration-break:clone] sm:text-[2.375rem] md:text-[2.875rem] lg:text-[3.375rem]"
               style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}
             >
               {headingText(header.description)}
             </h1>
-            <Link href={servicesHref} className={`lgl-gold-cta ${pillBase} mt-9 hover:opacity-85`} style={pillFont}>
-              {header.secondaryCta}
-              <span aria-hidden="true">→</span>
-            </Link>
+            <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
+              <Link href={servicesHref} className={`lgl-gold-cta ${pillBase} hover:opacity-85`} style={pillFont}>
+                {header.secondaryCta}
+                <span aria-hidden="true">→</span>
+              </Link>
+              <Link
+                href={workHref}
+                className={`${pillBase} border border-lgl-fg/20 text-lgl-fg/85 hover:border-lgl-gold hover:text-lgl-gold`}
+                style={pillFont}
+              >
+                {dict.nav.ourWork}
+                <span aria-hidden="true">→</span>
+              </Link>
+            </div>
           </motion.div>
         </Container>
       </Section>
