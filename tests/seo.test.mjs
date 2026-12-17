@@ -68,8 +68,13 @@ test("organization structured data encodes Pune local SEO, India reach, contact 
   assert.equal(org.address.postalCode, "412115");
   assert.equal(org.address.addressCountry, "IN");
   assert.equal(org.disambiguatingDescription, DISAMBIGUATION);
+  assert.equal(org.email, "hello@littlegiantlabs.in");
+  assert.equal(org.email, org.email.trim().toLowerCase());
+  assert.ok(!org.email.startsWith("mailto:"));
   assert.equal(org.contactPoint.length, 1);
-  assert.equal(org.contactPoint[0].email, siteConfig.email);
+  assert.equal(org.contactPoint[0].email, "hello@littlegiantlabs.in");
+  assert.equal(org.contactPoint[0].email, org.contactPoint[0].email.trim().toLowerCase());
+  assert.ok(!org.contactPoint[0].email.startsWith("mailto:"));
   assert.equal(org.hasOfferCatalog.itemListElement.length, servicePillars.length);
   assert.deepEqual(
     AREA_SERVED.map((area) => area.name),

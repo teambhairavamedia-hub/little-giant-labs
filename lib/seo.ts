@@ -54,6 +54,7 @@ const SERVICE_CATALOG = [
 
 /* Structured data describing the business, for Google's knowledge panel and local results. */
 export function organizationJsonLd() {
+  const email = siteConfig.email.trim().toLowerCase();
   return {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
@@ -94,13 +95,13 @@ export function organizationJsonLd() {
       "@type": "Organization",
       name: "Bhairava Media House LLP",
     },
-    email: siteConfig.email,
+    email,
     telephone: `+${siteConfig.whatsapp.number}`,
     contactPoint: [
       {
         "@type": "ContactPoint",
         contactType: "sales",
-        email: siteConfig.email,
+        email,
         telephone: `+${siteConfig.whatsapp.number}`,
         areaServed: ["IN", "US"],
         availableLanguage: ["English", "Hindi", "Marathi"],

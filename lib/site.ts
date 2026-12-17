@@ -7,7 +7,7 @@ export const siteConfig = {
     "Little Giant Labs is a digital marketing, branding and digital growth agency based in Pune, India, serving B2B, technology and consumer businesses across India, the USA and internationally.",
   // Founders as named on the About page; used in structured data and /llms.txt
   founders: ["Samir", "Rajesh"],
-  email: "Hello@Littlegiantlabs.in",
+  email: "hello@littlegiantlabs.in",
   // WhatsApp click-to-chat: `number` is the full international number without "+" or spaces, as wa.me expects
   whatsapp: {
     number: "919185160056",
