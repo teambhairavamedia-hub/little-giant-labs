@@ -5,8 +5,10 @@ import Image from "next/image";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import {
   dispatchIntroComplete,
+  introLogoSizes,
   markIntroPlayed,
 } from "@/lib/intro";
+import { brand } from "@/lib/brand";
 import { cn } from "@/lib/utils";
 import {
   DEFAULT_COLOR_THEME,
@@ -223,26 +225,20 @@ export function LandingCascade({ onComplete, onRevealStart }: LandingCascadeProp
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="mb-4 flex items-center justify-center gap-2 sm:gap-5"
         >
-          <Image
-            src={isDarkTheme ? "/lgl-logo-horizontal-dark.png" : "/lgl-logo-horizontal.png"}
-            alt="Little Giant Labs logo"
-            width={1200}
-            height={766}
-            sizes="(min-width: 640px) 226px, 176px"
-            priority
-            className="h-28 w-auto object-contain sm:h-36"
-            style={{ opacity: 1, mixBlendMode: "normal" }}
-          />
+          {/* Transparent logo matching the theme: grey lettering on light, white lettering on dark */}
+          <div>
+            <Image
+              src={isDarkTheme ? brand.logo.dark : brand.logo.light}
+              alt={brand.logo.alt}
+              width={brand.logo.width}
+              height={brand.logo.height}
+              sizes={introLogoSizes(brand.logo.width, brand.logo.height)}
+              priority
+              className="h-28 w-auto object-contain sm:h-36"
+              style={{ opacity: 1, mixBlendMode: "normal" }}
+            />
+          </div>
         </motion.div>
-        <motion.p
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: 0.05 }}
-          className="mb-3 text-[9px] sm:text-[10px] uppercase tracking-[0.28em] sm:tracking-[0.4em] text-[#0a0a0a]/40 font-medium"
-          style={{ color: isDarkTheme ? "rgba(248, 246, 240, 0.55)" : "rgba(10, 10, 10, 0.4)" }}
-        >
-          Digital Growth Studio
-        </motion.p>
       </div>
 
       <div className="pointer-events-none absolute inset-0 flex items-center justify-center">

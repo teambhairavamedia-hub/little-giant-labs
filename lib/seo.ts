@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { brand } from "./brand.ts";
 import { siteConfig } from "./site.ts";
 
 /* Open Graph and Twitter tags for one English page, so a shared link shows that page's own title and description.
@@ -21,7 +22,7 @@ export function socialMetadata(title: string, description: string, path: string)
 
 /* Change this whenever app/opengraph-image.tsx changes: chat apps cache preview images by address, so a new
    address makes them fetch the new image. */
-const SHARE_IMAGE_VERSION = "2026-12-17";
+const SHARE_IMAGE_VERSION = "2026-12-30-7";
 
 /* Core service catalog linked from the organization's structured data to each dedicated service landing page. */
 const SERVICE_CATALOG = [
@@ -66,7 +67,7 @@ export function organizationJsonLd() {
     disambiguatingDescription: DISAMBIGUATION,
     slogan: siteConfig.tagline,
     url: siteConfig.url,
-    logo: `${siteConfig.url}/lgl-mark-512.png`,
+    logo: `${siteConfig.url}${brand.icons.png512}`,
     image: `${siteConfig.url}/opengraph-image?v=${SHARE_IMAGE_VERSION}`,
     description: siteConfig.description,
     founder: siteConfig.founders.map((name) => ({ "@type": "Person", name })),

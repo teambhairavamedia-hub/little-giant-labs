@@ -77,10 +77,12 @@
   --lgl-nav-menu: rgba(255, 255, 255, 0.95);
 }
 
+/* Header logo: one version per theme (grey lettering on light, white lettering on dark), both transparent */
 .logo-mark-light { display: block; }
 .logo-mark-dark { display: none; }
 :root:not([data-theme="light"]) .logo-mark-light { display: none; }
 :root:not([data-theme="light"]) .logo-mark-dark { display: block; }
+
 
 @theme inline {
   --color-lgl-bg: var(--lgl-bg);

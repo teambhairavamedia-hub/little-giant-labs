@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { preload } from "react-dom";
 import { PublicChrome } from "@/components/layout/PublicChrome";
+import { brand } from "@/lib/brand";
 import { siteConfig } from "@/lib/site";
 import { SmoothScroll } from "@/components/layout/SmoothScroll";
 import { themeInitScript } from "@/lib/theme";
@@ -55,14 +56,14 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "48x48" },
+      { url: brand.icons.favicon, sizes: "48x48" },
       // Google prefers square icons in multiples of 48px
-      { url: "/lgl-mark-48.png", sizes: "48x48", type: "image/png" },
-      { url: "/lgl-mark-96.png", sizes: "96x96", type: "image/png" },
+      { url: brand.icons.png48, sizes: "48x48", type: "image/png" },
+      { url: brand.icons.png96, sizes: "96x96", type: "image/png" },
     ],
-    apple: [{ url: "/lgl-mark-apple.png", sizes: "180x180", type: "image/png" }],
+    apple: [{ url: brand.icons.apple, sizes: "180x180", type: "image/png" }],
   },
-  manifest: "/site.webmanifest",
+  // The web app manifest comes from app/manifest.ts (Next.js links it automatically)
 };
 
 export default function RootLayout({
