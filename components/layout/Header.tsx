@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
+import { brand } from "@/lib/brand";
 import { useI18n } from "@/lib/i18n/context";
 import { getLocalizedPath } from "@/lib/i18n/config";
 
@@ -95,12 +96,14 @@ export function Header() {
   const fgColor = "var(--lgl-nav-fg)";
   const fgMuted = "var(--lgl-nav-muted)";
 
-  /* Horizontal logo (1200×766) on every screen size, one fixed height per breakpoint (never changed by scrolling)
-     so the navbar height stays constant. Slightly larger on phones so the lettering stays readable. */
+  /* Horizontal logo (files and pixel size in lib/brand.ts) on every screen size, one fixed height per breakpoint
+     (never changed by scrolling) so the navbar height stays constant. Slightly larger on phones so the lettering
+     stays readable. */
   const logoClass =
     "h-20 w-auto max-w-full flex-none object-contain transition-transform duration-300 group-hover:scale-105 md:h-[5.5rem] xl:h-24";
-  /* Request small optimized variants matching the rendered widths (~125/138/150px) instead of the 1200px source */
-  const logoSizes = "(min-width: 1280px) 150px, (min-width: 768px) 138px, 125px";
+  /* Request small optimized variants matching the rendered widths (at 80/88/96px tall) instead of the full-size file */
+  const logoWidth = (height: number) => Math.round((height * brand.logo.width) / brand.logo.height);
+  const logoSizes = `(min-width: 1280px) ${logoWidth(96)}px, (min-width: 768px) ${logoWidth(88)}px, ${logoWidth(80)}px`;
 
   return (
     <>
@@ -118,21 +121,22 @@ export function Header() {
               aria-label="Little Giant Labs home"
               className="group col-start-1 row-start-1 flex w-max shrink-0 items-center justify-self-start transition-opacity hover:opacity-75"
             >
+              {/* Theme versions, swapped by CSS (globals.css): grey lettering on light, white lettering on dark */}
               <Image
-                src="/lgl-logo-horizontal.png"
-                alt="Little Giant Labs logo"
-                width={1200}
-                height={766}
+                src={brand.logo.light}
+                alt={brand.logo.alt}
+                width={brand.logo.width}
+                height={brand.logo.height}
                 sizes={logoSizes}
                 priority
                 className={`logo-mark-light ${logoClass}`}
               />
               <Image
-                src="/lgl-logo-horizontal-dark.png"
+                src={brand.logo.dark}
                 alt=""
                 aria-hidden="true"
-                width={1200}
-                height={766}
+                width={brand.logo.width}
+                height={brand.logo.height}
                 sizes={logoSizes}
                 priority
                 className={`logo-mark-dark ${logoClass}`}

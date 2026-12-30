@@ -16,6 +16,8 @@ const nextConfig: NextConfig = {
   // Project covers are stored in Vercel Blob; next/image resizes them and serves WebP/AVIF
   images: {
     formats: ["image/avif", "image/webp"],
+    // Compression levels images may request with `quality` (75 is the default); Next.js uses only listed values
+    qualities: [40, 50, 75],
     // In `next dev` images are served as-is: on some networks the DNS answers Blob with a NAT64 (64:ff9b::) address,
     // which the local optimizer rejects as a private IP, so covers would not show. Production builds still optimize.
     unoptimized: process.env.NODE_ENV === "development",    remotePatterns: [{ protocol: "https", hostname: "6xft9z0vzph7qrfh.public.blob.vercel-storage.com", pathname: "/media/**" }],

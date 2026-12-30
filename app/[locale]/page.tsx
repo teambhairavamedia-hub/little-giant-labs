@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
 import { HomeExperience } from "@/components/experience/HomeExperience";
+import { IntroLogoPreload } from "@/components/experience/IntroLogoPreload";
 import { isValidLocale, locales, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 
@@ -54,6 +55,7 @@ export default async function LocalizedHomePage({
 
   return (
     <main>
+      <IntroLogoPreload />
       <HomeExperience />
     </main>
   );

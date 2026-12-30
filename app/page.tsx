@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { preconnect } from "react-dom";
 import { HomeExperience } from "@/components/experience/HomeExperience";
+import { IntroLogoPreload } from "@/components/experience/IntroLogoPreload";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { jsonLdScript, organizationJsonLd, socialMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -68,6 +69,7 @@ export default function Home() {
   return (
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdScript(structuredData) }} />
+      <IntroLogoPreload />
       <HomeExperience />
     </main>
   );
